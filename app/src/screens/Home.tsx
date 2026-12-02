@@ -40,9 +40,6 @@ export default function Home() {
           </a>
         ))}
       </div>
-      <p className="muted" style={{ marginTop: 28, fontSize: 12 }}>
-        PokeFUT is an unofficial, free, non-profit fan project with no ads or purchases. Not affiliated with or endorsed by Nintendo, The Pokémon Company, Game Freak, Creatures or EA. Pokémon names and sprites belong to their owners.
-      </p>
     </>
   );
 }

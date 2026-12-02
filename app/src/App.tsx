@@ -10,6 +10,7 @@ import GymLadder from "./screens/GymLadder";
 import League from "./screens/League";
 import Guide from "./screens/Guide";
 import PacksPreview from "./screens/PacksPreview";
+import Legal from "./screens/Legal";
 
 const NAV: [string, string][] = [["/", "Home"], ["/builder", "Squad Builder"], ["/draft", "Draft"], ["/sbc", "Daily SBC"], ["/gyms", "Gym Ladder"], ["/league", "Invincibles"], ["/packs", "Packs ✦"], ["/dex", "Card Dex"], ["/guide", "Scouting Guide"]];
 
@@ -28,6 +29,10 @@ export default function App() {
     case "/league": screen = <League />; break;
     case "/guide": screen = <Guide />; break;
     case "/packs": screen = <PacksPreview />; break;
+    case "/about": screen = <Legal section="about" />; break;
+    case "/terms": screen = <Legal section="terms" />; break;
+    case "/privacy": screen = <Legal section="privacy" />; break;
+    case "/removal": screen = <Legal section="removal" />; break;
     default: screen = <Home />;
   }
   return (
@@ -46,6 +51,12 @@ export default function App() {
         </div>
       </div>
       <main className="page">{screen}</main>
+      <footer className="sitefoot">
+        <div className="in">
+          <nav><a href="#/about">About &amp; Credits</a><a href="#/terms">Terms</a><a href="#/privacy">Privacy</a><a href="#/removal">Content Removal</a><a href="https://github.com/connthi/pokefut" target="_blank" rel="noreferrer">GitHub</a></nav>
+          <p>Unofficial, free, non-profit fan project. Not affiliated with or endorsed by Nintendo, The Pokémon Company, Game Freak, Creatures Inc. or EA. Pokémon names and artwork belong to their respective owners.</p>
+        </div>
+      </footer>
     </>
   );
 }

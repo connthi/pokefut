@@ -10,7 +10,11 @@ npm run dev        # http://localhost:5173
 npm run build      # production build in dist/
 ```
 
-Sprites are served from `public/sprites`, a symlink to `../assets/sprites` (11 sets × 151, downloaded by `design/prototype/sprites.py`).
+Sprites are served from `public/sprites` (27 MB): optimized copies of the originals in `../assets/sprites`. Pixel and Red/Blue stay PNG; artwork and 3D are resized 320px WebP; animated sprites are WebP where smaller, else GIF (listed in `src/data/anim-gif.json`). Regenerate with:
+
+```bash
+python3 scripts/optimize_sprites.py ../assets/sprites public/sprites
+```
 
 ## Regenerate card data
 
@@ -36,6 +40,5 @@ npm run data       # rewrites src/data/cards.json and src/data/routes.json
 | `src/screens/` | Home, Squad Builder, Draft, Daily SBC, 151 Challenge / Route Draft, Gym Ladder, Invincibles, Card Dex, Scouting Guide |
 
 ## Before a public launch
-- Convert artwork/HOME sprites to WebP (dist is ~120 MB with every sprite set; pixel sprites alone are tiny).
-- Pick the public name (D8) and add Content Removal / Privacy pages.
+- Pick the public name (D8). (About, Terms, Privacy and Content Removal pages are live at `#/about`, `#/terms`, `#/privacy`, `#/removal`.)
 - Online leaderboards (D18: local-first for now).

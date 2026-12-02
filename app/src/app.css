@@ -229,3 +229,16 @@ select,input[type=text],input[type=search]{background:var(--panel2);border:1px s
 .wobdots{display:inline-flex;gap:16px}
 .wobdots i{width:16px;height:16px;border-radius:50%;background:#2a3542;transition:background .2s,box-shadow .2s}
 .wobdots i.on{background:var(--text);box-shadow:0 0 12px #fff}
+/* footer + legal */
+.sitefoot{border-top:1px solid var(--line);margin-top:30px}
+.sitefoot .in{max-width:1240px;margin:0 auto;padding:18px 16px 28px;color:var(--muted);font-size:12px}
+.sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
+.sitefoot a{color:var(--text);text-decoration:none;font:700 13px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase}
+.sitefoot a:hover{color:var(--accent)}
+.sitefoot p{margin:0;max-width:820px}
+.legal{max-width:860px}
+.legal p,.legal li{color:#c9d3de;line-height:1.6}
+.legal a{color:var(--accent2)}
+.legal .chip{text-decoration:none;color:var(--text);cursor:pointer}
+.legal .chip.on{background:var(--text);color:#0a0e13}
+.legal th{white-space:nowrap;vertical-align:top;color:var(--text)}
