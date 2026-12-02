@@ -1,0 +1,8434 @@
+[
+ {
+  "id": 1,
+  "name": "bulbasaur",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "1",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 49,
+   "defense": 49,
+   "special-attack": 65,
+   "special-defense": 65,
+   "speed": 45
+  },
+  "locs": {
+   "cerulean-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 6.9
+ },
+ {
+  "id": 2,
+  "name": "ivysaur",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "1",
+  "from": "bulbasaur",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 62,
+   "defense": 63,
+   "special-attack": 80,
+   "special-defense": 80,
+   "speed": 60
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 13.0
+ },
+ {
+  "id": 3,
+  "name": "venusaur",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "1",
+  "from": "ivysaur",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 82,
+   "defense": 83,
+   "special-attack": 100,
+   "special-defense": 100,
+   "speed": 80
+  },
+  "locs": {},
+  "height_m": 2.0,
+  "weight_kg": 100.0
+ },
+ {
+  "id": 4,
+  "name": "charmander",
+  "types": [
+   "fire"
+  ],
+  "habitat": "mountain",
+  "chain": "2",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 39,
+   "attack": 52,
+   "defense": 43,
+   "special-attack": 60,
+   "special-defense": 50,
+   "speed": 65
+  },
+  "locs": {
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 8.5
+ },
+ {
+  "id": 5,
+  "name": "charmeleon",
+  "types": [
+   "fire"
+  ],
+  "habitat": "mountain",
+  "chain": "2",
+  "from": "charmander",
+  "legendary": false,
+  "stats": {
+   "hp": 58,
+   "attack": 64,
+   "defense": 58,
+   "special-attack": 80,
+   "special-defense": 65,
+   "speed": 80
+  },
+  "locs": {},
+  "height_m": 1.1,
+  "weight_kg": 19.0
+ },
+ {
+  "id": 6,
+  "name": "charizard",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "habitat": "mountain",
+  "chain": "2",
+  "from": "charmeleon",
+  "legendary": false,
+  "stats": {
+   "hp": 78,
+   "attack": 84,
+   "defense": 78,
+   "special-attack": 109,
+   "special-defense": 85,
+   "speed": 100
+  },
+  "locs": {},
+  "height_m": 1.7,
+  "weight_kg": 90.5
+ },
+ {
+  "id": 7,
+  "name": "squirtle",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "3",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 44,
+   "attack": 48,
+   "defense": 65,
+   "special-attack": 50,
+   "special-defense": 64,
+   "speed": 43
+  },
+  "locs": {
+   "vermilion-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 9.0
+ },
+ {
+  "id": 8,
+  "name": "wartortle",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "3",
+  "from": "squirtle",
+  "legendary": false,
+  "stats": {
+   "hp": 59,
+   "attack": 63,
+   "defense": 80,
+   "special-attack": 65,
+   "special-defense": 80,
+   "speed": 58
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 22.5
+ },
+ {
+  "id": 9,
+  "name": "blastoise",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "3",
+  "from": "wartortle",
+  "legendary": false,
+  "stats": {
+   "hp": 79,
+   "attack": 83,
+   "defense": 100,
+   "special-attack": 85,
+   "special-defense": 105,
+   "speed": 78
+  },
+  "locs": {},
+  "height_m": 1.6,
+  "weight_kg": 85.5
+ },
+ {
+  "id": 10,
+  "name": "caterpie",
+  "types": [
+   "bug"
+  ],
+  "habitat": "forest",
+  "chain": "4",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 30,
+   "defense": 35,
+   "special-attack": 20,
+   "special-defense": 20,
+   "speed": 45
+  },
+  "locs": {
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "viridian-forest-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 2.9
+ },
+ {
+  "id": 11,
+  "name": "metapod",
+  "types": [
+   "bug"
+  ],
+  "habitat": "forest",
+  "chain": "4",
+  "from": "caterpie",
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 20,
+   "defense": 55,
+   "special-attack": 25,
+   "special-defense": 25,
+   "speed": 30
+  },
+  "locs": {
+   "kanto-route-24-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "viridian-forest-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 9.9
+ },
+ {
+  "id": 12,
+  "name": "butterfree",
+  "types": [
+   "bug",
+   "flying"
+  ],
+  "habitat": "forest",
+  "chain": "4",
+  "from": "metapod",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 45,
+   "defense": 50,
+   "special-attack": 90,
+   "special-defense": 80,
+   "speed": 70
+  },
+  "locs": {},
+  "height_m": 1.1,
+  "weight_kg": 32.0
+ },
+ {
+  "id": 13,
+  "name": "weedle",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "5",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 35,
+   "defense": 30,
+   "special-attack": 20,
+   "special-defense": 20,
+   "speed": 50
+  },
+  "locs": {
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "red"
+    ],
+    "rate": 15
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "viridian-forest-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 45
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 3.2
+ },
+ {
+  "id": 14,
+  "name": "kakuna",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "5",
+  "from": "weedle",
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 25,
+   "defense": 50,
+   "special-attack": 25,
+   "special-defense": 25,
+   "speed": 35
+  },
+  "locs": {
+   "kanto-route-24-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "viridian-forest-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 10.0
+ },
+ {
+  "id": 15,
+  "name": "beedrill",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "5",
+  "from": "kakuna",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 90,
+   "defense": 40,
+   "special-attack": 45,
+   "special-defense": 80,
+   "speed": 75
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 29.5
+ },
+ {
+  "id": 16,
+  "name": "pidgey",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "forest",
+  "chain": "6",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 45,
+   "defense": 40,
+   "special-attack": 35,
+   "special-defense": 35,
+   "speed": 56
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-1-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 45
+   },
+   "kanto-route-3-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 45
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 29
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 29
+   },
+   "viridian-forest-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 24
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 1.8
+ },
+ {
+  "id": 17,
+  "name": "pidgeotto",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "forest",
+  "chain": "6",
+  "from": "pidgey",
+  "legendary": false,
+  "stats": {
+   "hp": 63,
+   "attack": 60,
+   "defense": 55,
+   "special-attack": 50,
+   "special-defense": 50,
+   "speed": 71
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "viridian-forest-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   }
+  },
+  "height_m": 1.1,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 18,
+  "name": "pidgeot",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "forest",
+  "chain": "6",
+  "from": "pidgeotto",
+  "legendary": false,
+  "stats": {
+   "hp": 83,
+   "attack": 80,
+   "defense": 75,
+   "special-attack": 70,
+   "special-defense": 70,
+   "speed": 101
+  },
+  "locs": {},
+  "height_m": 1.5,
+  "weight_kg": 39.5
+ },
+ {
+  "id": 19,
+  "name": "rattata",
+  "types": [
+   "normal"
+  ],
+  "habitat": "grassland",
+  "chain": "7",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 56,
+   "defense": 35,
+   "special-attack": 25,
+   "special-defense": 35,
+   "speed": 72
+  },
+  "locs": {
+   "kanto-route-1-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-3-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-4-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-16-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 45
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 3.5
+ },
+ {
+  "id": 20,
+  "name": "raticate",
+  "types": [
+   "normal"
+  ],
+  "habitat": "grassland",
+  "chain": "7",
+  "from": "rattata",
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 81,
+   "defense": 60,
+   "special-attack": 50,
+   "special-defense": 70,
+   "speed": 97
+  },
+  "locs": {
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-route-16-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 30
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 18.5
+ },
+ {
+  "id": 21,
+  "name": "spearow",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "8",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 60,
+   "defense": 30,
+   "special-attack": 31,
+   "special-defense": 31,
+   "speed": 70
+  },
+  "locs": {
+   "kanto-route-3-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "kanto-route-4-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 35
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 35
+   },
+   "kanto-route-16-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 2.0
+ },
+ {
+  "id": 22,
+  "name": "fearow",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "8",
+  "from": "spearow",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 90,
+   "defense": 65,
+   "special-attack": 61,
+   "special-defense": 61,
+   "speed": 100
+  },
+  "locs": {
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-route-16-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 38.0
+ },
+ {
+  "id": 23,
+  "name": "ekans",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "9",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 60,
+   "defense": 44,
+   "special-attack": 40,
+   "special-defense": 54,
+   "speed": 55
+  },
+  "locs": {
+   "kanto-route-4-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 25
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 25
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 25
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 40
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 2.0,
+  "weight_kg": 6.9
+ },
+ {
+  "id": 24,
+  "name": "arbok",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "9",
+  "from": "ekans",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 95,
+   "defense": 69,
+   "special-attack": 65,
+   "special-defense": 79,
+   "speed": 80
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 5
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 3.5,
+  "weight_kg": 65.0
+ },
+ {
+  "id": 25,
+  "name": "pikachu",
+  "types": [
+   "electric"
+  ],
+  "habitat": "forest",
+  "chain": "10",
+  "from": "pichu",
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 55,
+   "defense": 40,
+   "special-attack": 50,
+   "special-defense": 50,
+   "speed": 90
+  },
+  "locs": {
+   "pallet-town-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "viridian-forest-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 6.0
+ },
+ {
+  "id": 26,
+  "name": "raichu",
+  "types": [
+   "electric"
+  ],
+  "habitat": "forest",
+  "chain": "10",
+  "from": "pikachu",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 90,
+   "defense": 55,
+   "special-attack": 90,
+   "special-defense": 80,
+   "speed": 110
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 27,
+  "name": "sandshrew",
+  "types": [
+   "ground"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "11",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 75,
+   "defense": 85,
+   "special-attack": 20,
+   "special-defense": 30,
+   "speed": 40
+  },
+  "locs": {
+   "mt-moon-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "kanto-route-3-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-4-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 40
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 12.0
+ },
+ {
+  "id": 28,
+  "name": "sandslash",
+  "types": [
+   "ground"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "11",
+  "from": "sandshrew",
+  "legendary": false,
+  "stats": {
+   "hp": 75,
+   "attack": 100,
+   "defense": 110,
+   "special-attack": 45,
+   "special-defense": 55,
+   "speed": 65
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 5
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 29.5
+ },
+ {
+  "id": 29,
+  "name": "nidoran-f",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "12",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 47,
+   "defense": 52,
+   "special-attack": 40,
+   "special-defense": 40,
+   "speed": 41
+  },
+  "locs": {
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-underground-path-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 7.0
+ },
+ {
+  "id": 30,
+  "name": "nidorina",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "12",
+  "from": "nidoran-f",
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 62,
+   "defense": 67,
+   "special-attack": 55,
+   "special-defense": 55,
+   "speed": 56
+  },
+  "locs": {
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "blue"
+    ],
+    "rate": 10
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "red"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 20.0
+ },
+ {
+  "id": 31,
+  "name": "nidoqueen",
+  "types": [
+   "poison",
+   "ground"
+  ],
+  "habitat": "grassland",
+  "chain": "12",
+  "from": "nidorina",
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 92,
+   "defense": 87,
+   "special-attack": 75,
+   "special-defense": 85,
+   "speed": 76
+  },
+  "locs": {},
+  "height_m": 1.3,
+  "weight_kg": 60.0
+ },
+ {
+  "id": 32,
+  "name": "nidoran-m",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "13",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 46,
+   "attack": 57,
+   "defense": 40,
+   "special-attack": 40,
+   "special-defense": 40,
+   "speed": 50
+  },
+  "locs": {
+   "kanto-route-2-south-towards-viridian-city": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 9.0
+ },
+ {
+  "id": 33,
+  "name": "nidorino",
+  "types": [
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "13",
+  "from": "nidoran-m",
+  "legendary": false,
+  "stats": {
+   "hp": 61,
+   "attack": 72,
+   "defense": 57,
+   "special-attack": 55,
+   "special-defense": 55,
+   "speed": 65
+  },
+  "locs": {
+   "kanto-route-9-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.9,
+  "weight_kg": 19.5
+ },
+ {
+  "id": 34,
+  "name": "nidoking",
+  "types": [
+   "poison",
+   "ground"
+  ],
+  "habitat": "grassland",
+  "chain": "13",
+  "from": "nidorino",
+  "legendary": false,
+  "stats": {
+   "hp": 81,
+   "attack": 102,
+   "defense": 77,
+   "special-attack": 85,
+   "special-defense": 75,
+   "speed": 85
+  },
+  "locs": {},
+  "height_m": 1.4,
+  "weight_kg": 62.0
+ },
+ {
+  "id": 35,
+  "name": "clefairy",
+  "types": [
+   "fairy"
+  ],
+  "habitat": "mountain",
+  "chain": "14",
+  "from": "cleffa",
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 45,
+   "defense": 48,
+   "special-attack": 60,
+   "special-defense": 65,
+   "speed": 35
+  },
+  "locs": {
+   "mt-moon-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "mt-moon-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "mt-moon-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 7.5
+ },
+ {
+  "id": 36,
+  "name": "clefable",
+  "types": [
+   "fairy"
+  ],
+  "habitat": "mountain",
+  "chain": "14",
+  "from": "clefairy",
+  "legendary": false,
+  "stats": {
+   "hp": 95,
+   "attack": 70,
+   "defense": 73,
+   "special-attack": 95,
+   "special-defense": 90,
+   "speed": 60
+  },
+  "locs": {},
+  "height_m": 1.3,
+  "weight_kg": 40.0
+ },
+ {
+  "id": 37,
+  "name": "vulpix",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "15",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 38,
+   "attack": 41,
+   "defense": 40,
+   "special-attack": 50,
+   "special-defense": 65,
+   "speed": 65
+  },
+  "locs": {
+   "kanto-route-7-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 10
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 15
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 9.9
+ },
+ {
+  "id": 38,
+  "name": "ninetales",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "15",
+  "from": "vulpix",
+  "legendary": false,
+  "stats": {
+   "hp": 73,
+   "attack": 76,
+   "defense": 75,
+   "special-attack": 81,
+   "special-defense": 100,
+   "speed": 100
+  },
+  "locs": {},
+  "height_m": 1.1,
+  "weight_kg": 19.9
+ },
+ {
+  "id": 39,
+  "name": "jigglypuff",
+  "types": [
+   "normal",
+   "fairy"
+  ],
+  "habitat": "grassland",
+  "chain": "16",
+  "from": "igglybuff",
+  "legendary": false,
+  "stats": {
+   "hp": 115,
+   "attack": 45,
+   "defense": 20,
+   "special-attack": 45,
+   "special-defense": 25,
+   "speed": 20
+  },
+  "locs": {
+   "kanto-route-3-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 5.5
+ },
+ {
+  "id": 40,
+  "name": "wigglytuff",
+  "types": [
+   "normal",
+   "fairy"
+  ],
+  "habitat": "grassland",
+  "chain": "16",
+  "from": "jigglypuff",
+  "legendary": false,
+  "stats": {
+   "hp": 140,
+   "attack": 70,
+   "defense": 45,
+   "special-attack": 85,
+   "special-defense": 50,
+   "speed": 45
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 12.0
+ },
+ {
+  "id": 41,
+  "name": "zubat",
+  "types": [
+   "poison",
+   "flying"
+  ],
+  "habitat": "cave",
+  "chain": "17",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 45,
+   "defense": 35,
+   "special-attack": 30,
+   "special-defense": 40,
+   "speed": 55
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 45
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "mt-moon-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 79
+   },
+   "rock-tunnel-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "mt-moon-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 65
+   },
+   "mt-moon-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "rock-tunnel-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 7.5
+ },
+ {
+  "id": 42,
+  "name": "golbat",
+  "types": [
+   "poison",
+   "flying"
+  ],
+  "habitat": "cave",
+  "chain": "17",
+  "from": "zubat",
+  "legendary": false,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 70,
+   "special-attack": 65,
+   "special-defense": 75,
+   "speed": 90
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 55.0
+ },
+ {
+  "id": 43,
+  "name": "oddish",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "18",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 50,
+   "defense": 55,
+   "special-attack": 75,
+   "special-defense": 65,
+   "speed": 30
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 35
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 35
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 30
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 30
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 5.4
+ },
+ {
+  "id": 44,
+  "name": "gloom",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "18",
+  "from": "oddish",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 65,
+   "defense": 70,
+   "special-attack": 85,
+   "special-defense": 75,
+   "speed": 40
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 8.6
+ },
+ {
+  "id": 45,
+  "name": "vileplume",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "grassland",
+  "chain": "18",
+  "from": "gloom",
+  "legendary": false,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 85,
+   "special-attack": 110,
+   "special-defense": 90,
+   "speed": 50
+  },
+  "locs": {},
+  "height_m": 1.2,
+  "weight_kg": 18.6
+ },
+ {
+  "id": 46,
+  "name": "paras",
+  "types": [
+   "bug",
+   "grass"
+  ],
+  "habitat": "forest",
+  "chain": "19",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 70,
+   "defense": 55,
+   "special-attack": 45,
+   "special-defense": 55,
+   "speed": 25
+  },
+  "locs": {
+   "mt-moon-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "mt-moon-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "mt-moon-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 5.4
+ },
+ {
+  "id": 47,
+  "name": "parasect",
+  "types": [
+   "bug",
+   "grass"
+  ],
+  "habitat": "forest",
+  "chain": "19",
+  "from": "paras",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 95,
+   "defense": 80,
+   "special-attack": 60,
+   "special-defense": 80,
+   "speed": 30
+  },
+  "locs": {
+   "kanto-route-18-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 29.5
+ },
+ {
+  "id": 48,
+  "name": "venonat",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "20",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 55,
+   "defense": 50,
+   "special-attack": 40,
+   "special-defense": 55,
+   "speed": 45
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 49,
+  "name": "venomoth",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "20",
+  "from": "venonat",
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 65,
+   "defense": 60,
+   "special-attack": 90,
+   "special-defense": 75,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-route-14-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.5,
+  "weight_kg": 12.5
+ },
+ {
+  "id": 50,
+  "name": "diglett",
+  "types": [
+   "ground"
+  ],
+  "habitat": "cave",
+  "chain": "21",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 10,
+   "attack": 55,
+   "defense": 25,
+   "special-attack": 35,
+   "special-defense": 45,
+   "speed": 95
+  },
+  "locs": {
+   "digletts-cave-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 95
+   }
+  },
+  "height_m": 0.2,
+  "weight_kg": 0.8
+ },
+ {
+  "id": 51,
+  "name": "dugtrio",
+  "types": [
+   "ground"
+  ],
+  "habitat": "cave",
+  "chain": "21",
+  "from": "diglett",
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 100,
+   "defense": 50,
+   "special-attack": 50,
+   "special-defense": 70,
+   "speed": 120
+  },
+  "locs": {
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "digletts-cave-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 33.3
+ },
+ {
+  "id": 52,
+  "name": "meowth",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "22",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 45,
+   "defense": 35,
+   "special-attack": 40,
+   "special-defense": 40,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-route-5-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 30
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 30
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 4.2
+ },
+ {
+  "id": 53,
+  "name": "persian",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "22",
+  "from": "meowth",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 70,
+   "defense": 60,
+   "special-attack": 65,
+   "special-defense": 65,
+   "speed": 115
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 32.0
+ },
+ {
+  "id": 54,
+  "name": "psyduck",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "23",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 52,
+   "defense": 48,
+   "special-attack": 65,
+   "special-defense": 50,
+   "speed": 55
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 15
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 35
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 15
+   },
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 33
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 95
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 33
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 33
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 19.6
+ },
+ {
+  "id": 55,
+  "name": "golduck",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "23",
+  "from": "psyduck",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 82,
+   "defense": 78,
+   "special-attack": 95,
+   "special-defense": 80,
+   "speed": 85
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 1
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 1
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 4
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.7,
+  "weight_kg": 76.6
+ },
+ {
+  "id": 56,
+  "name": "mankey",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "mountain",
+  "chain": "24",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 80,
+   "defense": 35,
+   "special-attack": 35,
+   "special-defense": 45,
+   "speed": 70
+  },
+  "locs": {
+   "kanto-route-3-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-4-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 25
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 25
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 30
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 30
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 28.0
+ },
+ {
+  "id": 57,
+  "name": "primeape",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "mountain",
+  "chain": "24",
+  "from": "mankey",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 105,
+   "defense": 60,
+   "special-attack": 60,
+   "special-defense": 70,
+   "speed": 95
+  },
+  "locs": {
+   "kanto-route-23-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 32.0
+ },
+ {
+  "id": 58,
+  "name": "growlithe",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "25",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 70,
+   "defense": 45,
+   "special-attack": 70,
+   "special-defense": 50,
+   "speed": 60
+  },
+  "locs": {
+   "kanto-route-7-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 10
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 19.0
+ },
+ {
+  "id": 59,
+  "name": "arcanine",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "25",
+  "from": "growlithe",
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 110,
+   "defense": 80,
+   "special-attack": 100,
+   "special-defense": 80,
+   "speed": 95
+  },
+  "locs": {},
+  "height_m": 1.9,
+  "weight_kg": 155.0
+ },
+ {
+  "id": 60,
+  "name": "poliwag",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "26",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 50,
+   "defense": 40,
+   "special-attack": 40,
+   "special-defense": 40,
+   "speed": 90
+  },
+  "locs": {
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "viridian-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 150
+   },
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "celadon-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "fuchsia-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 140
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 120
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 12.4
+ },
+ {
+  "id": 61,
+  "name": "poliwhirl",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "26",
+  "from": "poliwag",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 65,
+   "defense": 65,
+   "special-attack": 50,
+   "special-defense": 50,
+   "speed": 90
+  },
+  "locs": {
+   "celadon-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 20.0
+ },
+ {
+  "id": 62,
+  "name": "poliwrath",
+  "types": [
+   "water",
+   "fighting"
+  ],
+  "habitat": "waters-edge",
+  "chain": "26",
+  "from": "poliwhirl",
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 95,
+   "defense": 95,
+   "special-attack": 70,
+   "special-defense": 90,
+   "speed": 70
+  },
+  "locs": {},
+  "height_m": 1.3,
+  "weight_kg": 54.0
+ },
+ {
+  "id": 63,
+  "name": "abra",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "urban",
+  "chain": "27",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 25,
+   "attack": 20,
+   "defense": 15,
+   "special-attack": 105,
+   "special-defense": 55,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-route-5-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-route-8-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.9,
+  "weight_kg": 19.5
+ },
+ {
+  "id": 64,
+  "name": "kadabra",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "urban",
+  "chain": "27",
+  "from": "abra",
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 35,
+   "defense": 30,
+   "special-attack": 120,
+   "special-defense": 70,
+   "speed": 105
+  },
+  "locs": {
+   "kanto-route-8-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 56.5
+ },
+ {
+  "id": 65,
+  "name": "alakazam",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "urban",
+  "chain": "27",
+  "from": "kadabra",
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 50,
+   "defense": 45,
+   "special-attack": 135,
+   "special-defense": 95,
+   "speed": 120
+  },
+  "locs": {},
+  "height_m": 1.5,
+  "weight_kg": 48.0
+ },
+ {
+  "id": 66,
+  "name": "machop",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "mountain",
+  "chain": "28",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 50,
+   "special-attack": 35,
+   "special-defense": 35,
+   "speed": 35
+  },
+  "locs": {
+   "rock-tunnel-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "rock-tunnel-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 19.5
+ },
+ {
+  "id": 67,
+  "name": "machoke",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "mountain",
+  "chain": "28",
+  "from": "machop",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 100,
+   "defense": 70,
+   "special-attack": 50,
+   "special-defense": 60,
+   "speed": 45
+  },
+  "locs": {
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-underground-path-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.5,
+  "weight_kg": 70.5
+ },
+ {
+  "id": 68,
+  "name": "machamp",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "mountain",
+  "chain": "28",
+  "from": "machoke",
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 130,
+   "defense": 80,
+   "special-attack": 65,
+   "special-defense": 85,
+   "speed": 55
+  },
+  "locs": {},
+  "height_m": 1.6,
+  "weight_kg": 130.0
+ },
+ {
+  "id": 69,
+  "name": "bellsprout",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "29",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 75,
+   "defense": 35,
+   "special-attack": 70,
+   "special-defense": 30,
+   "speed": 40
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-5-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 35
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 35
+   },
+   "kanto-route-7-area": {
+    "v": [
+     "blue"
+    ],
+    "rate": 30
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   }
+  },
+  "height_m": 0.7,
+  "weight_kg": 4.0
+ },
+ {
+  "id": 70,
+  "name": "weepinbell",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "29",
+  "from": "bellsprout",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 90,
+   "defense": 50,
+   "special-attack": 85,
+   "special-defense": 45,
+   "speed": 55
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 6.4
+ },
+ {
+  "id": 71,
+  "name": "victreebel",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "habitat": "forest",
+  "chain": "29",
+  "from": "weepinbell",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 105,
+   "defense": 65,
+   "special-attack": 100,
+   "special-defense": 70,
+   "speed": 70
+  },
+  "locs": {},
+  "height_m": 1.7,
+  "weight_kg": 15.5
+ },
+ {
+  "id": 72,
+  "name": "tentacool",
+  "types": [
+   "water",
+   "poison"
+  ],
+  "habitat": "sea",
+  "chain": "30",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 40,
+   "defense": 35,
+   "special-attack": 50,
+   "special-defense": 100,
+   "speed": 70
+  },
+  "locs": {
+   "seafoam-islands-b3f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 160
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 140
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "viridian-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "vermilion-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 160
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   }
+  },
+  "height_m": 0.9,
+  "weight_kg": 45.5
+ },
+ {
+  "id": 73,
+  "name": "tentacruel",
+  "types": [
+   "water",
+   "poison"
+  ],
+  "habitat": "sea",
+  "chain": "30",
+  "from": "tentacool",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 70,
+   "defense": 65,
+   "special-attack": 80,
+   "special-defense": 120,
+   "speed": 100
+  },
+  "locs": {
+   "kanto-sea-route-19-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 55.0
+ },
+ {
+  "id": 74,
+  "name": "geodude",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "habitat": "mountain",
+  "chain": "31",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 80,
+   "defense": 100,
+   "special-attack": 30,
+   "special-defense": 30,
+   "speed": 20
+  },
+  "locs": {
+   "mt-moon-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "rock-tunnel-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "mt-moon-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 26
+   },
+   "mt-moon-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "rock-tunnel-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 65
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 45
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 20.0
+ },
+ {
+  "id": 75,
+  "name": "graveler",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "habitat": "mountain",
+  "chain": "31",
+  "from": "geodude",
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 95,
+   "defense": 115,
+   "special-attack": 45,
+   "special-defense": 45,
+   "speed": 35
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 105.0
+ },
+ {
+  "id": 76,
+  "name": "golem",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "habitat": "mountain",
+  "chain": "31",
+  "from": "graveler",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 120,
+   "defense": 130,
+   "special-attack": 55,
+   "special-defense": 65,
+   "speed": 45
+  },
+  "locs": {},
+  "height_m": 1.4,
+  "weight_kg": 300.0
+ },
+ {
+  "id": 77,
+  "name": "ponyta",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "32",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 85,
+   "defense": 55,
+   "special-attack": 65,
+   "special-defense": 65,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-route-17-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 24
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 24
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 78,
+  "name": "rapidash",
+  "types": [
+   "fire"
+  ],
+  "habitat": "grassland",
+  "chain": "32",
+  "from": "ponyta",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 100,
+   "defense": 70,
+   "special-attack": 80,
+   "special-defense": 80,
+   "speed": 105
+  },
+  "locs": {},
+  "height_m": 1.7,
+  "weight_kg": 95.0
+ },
+ {
+  "id": 79,
+  "name": "slowpoke",
+  "types": [
+   "water",
+   "psychic"
+  ],
+  "habitat": "waters-edge",
+  "chain": "33",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 65,
+   "defense": 65,
+   "special-attack": 40,
+   "special-defense": 40,
+   "speed": 15
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red"
+    ],
+    "rate": 35
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red"
+    ],
+    "rate": 15
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 95
+   },
+   "celadon-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 95
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 36.0
+ },
+ {
+  "id": 80,
+  "name": "slowbro",
+  "types": [
+   "water",
+   "psychic"
+  ],
+  "habitat": "waters-edge",
+  "chain": "33",
+  "from": "slowpoke",
+  "legendary": false,
+  "stats": {
+   "hp": 95,
+   "attack": 75,
+   "defense": 110,
+   "special-attack": 100,
+   "special-defense": 80,
+   "speed": 30
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 1
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red"
+    ],
+    "rate": 4
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 78.5
+ },
+ {
+  "id": 81,
+  "name": "magnemite",
+  "types": [
+   "electric",
+   "steel"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "34",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 25,
+   "attack": 35,
+   "defense": 70,
+   "special-attack": 95,
+   "special-defense": 55,
+   "speed": 45
+  },
+  "locs": {
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 6.0
+ },
+ {
+  "id": 82,
+  "name": "magneton",
+  "types": [
+   "electric",
+   "steel"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "34",
+  "from": "magnemite",
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 60,
+   "defense": 95,
+   "special-attack": 120,
+   "special-defense": 70,
+   "speed": 70
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 60.0
+ },
+ {
+  "id": 83,
+  "name": "farfetchd",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "grassland",
+  "chain": "35",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 52,
+   "attack": 90,
+   "defense": 55,
+   "special-attack": 58,
+   "special-defense": 62,
+   "speed": 60
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 15.0
+ },
+ {
+  "id": 84,
+  "name": "doduo",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "grassland",
+  "chain": "36",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 85,
+   "defense": 45,
+   "special-attack": 35,
+   "special-defense": 35,
+   "speed": 75
+  },
+  "locs": {
+   "kanto-route-16-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.4,
+  "weight_kg": 39.2
+ },
+ {
+  "id": 85,
+  "name": "dodrio",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "habitat": "grassland",
+  "chain": "36",
+  "from": "doduo",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 110,
+   "defense": 70,
+   "special-attack": 60,
+   "special-defense": 60,
+   "speed": 110
+  },
+  "locs": {
+   "kanto-route-17-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.8,
+  "weight_kg": 85.2
+ },
+ {
+  "id": 86,
+  "name": "seel",
+  "types": [
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "37",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 45,
+   "defense": 55,
+   "special-attack": 45,
+   "special-defense": 70,
+   "speed": 45
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.1,
+  "weight_kg": 90.0
+ },
+ {
+  "id": 87,
+  "name": "dewgong",
+  "types": [
+   "water",
+   "ice"
+  ],
+  "habitat": "sea",
+  "chain": "37",
+  "from": "seel",
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 70,
+   "defense": 80,
+   "special-attack": 70,
+   "special-defense": 95,
+   "speed": 70
+  },
+  "locs": {
+   "seafoam-islands-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.7,
+  "weight_kg": 120.0
+ },
+ {
+  "id": 88,
+  "name": "grimer",
+  "types": [
+   "poison"
+  ],
+  "habitat": "urban",
+  "chain": "38",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 80,
+   "defense": 50,
+   "special-attack": 40,
+   "special-defense": 50,
+   "speed": 25
+  },
+  "locs": {
+   "kanto-power-plant-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 40
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 45
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.9,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 89,
+  "name": "muk",
+  "types": [
+   "poison"
+  ],
+  "habitat": "urban",
+  "chain": "38",
+  "from": "grimer",
+  "legendary": false,
+  "stats": {
+   "hp": 105,
+   "attack": 105,
+   "defense": 75,
+   "special-attack": 65,
+   "special-defense": 100,
+   "speed": 50
+  },
+  "locs": {
+   "kanto-power-plant-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 90,
+  "name": "shellder",
+  "types": [
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "39",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 65,
+   "defense": 100,
+   "special-attack": 45,
+   "special-defense": 25,
+   "speed": 40
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 19
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 55
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 4.0
+ },
+ {
+  "id": 91,
+  "name": "cloyster",
+  "types": [
+   "water",
+   "ice"
+  ],
+  "habitat": "sea",
+  "chain": "39",
+  "from": "shellder",
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 95,
+   "defense": 180,
+   "special-attack": 85,
+   "special-defense": 45,
+   "speed": 70
+  },
+  "locs": {},
+  "height_m": 1.5,
+  "weight_kg": 132.5
+ },
+ {
+  "id": 92,
+  "name": "gastly",
+  "types": [
+   "ghost",
+   "poison"
+  ],
+  "habitat": "cave",
+  "chain": "40",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 35,
+   "defense": 30,
+   "special-attack": 100,
+   "special-defense": 35,
+   "speed": 80
+  },
+  "locs": {
+   "pokemon-tower-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 95
+   },
+   "pokemon-tower-4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 95
+   },
+   "pokemon-tower-5f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "pokemon-tower-6f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "pokemon-tower-7f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 90
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 0.1
+ },
+ {
+  "id": 93,
+  "name": "haunter",
+  "types": [
+   "ghost",
+   "poison"
+  ],
+  "habitat": "cave",
+  "chain": "40",
+  "from": "gastly",
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 50,
+   "defense": 45,
+   "special-attack": 115,
+   "special-defense": 55,
+   "speed": 95
+  },
+  "locs": {
+   "pokemon-tower-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "pokemon-tower-4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "pokemon-tower-5f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "pokemon-tower-6f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 6
+   },
+   "pokemon-tower-7f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 0.1
+ },
+ {
+  "id": 94,
+  "name": "gengar",
+  "types": [
+   "ghost",
+   "poison"
+  ],
+  "habitat": "cave",
+  "chain": "40",
+  "from": "haunter",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 65,
+   "defense": 60,
+   "special-attack": 130,
+   "special-defense": 75,
+   "speed": 110
+  },
+  "locs": {},
+  "height_m": 1.5,
+  "weight_kg": 40.5
+ },
+ {
+  "id": 95,
+  "name": "onix",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "habitat": "cave",
+  "chain": "41",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 45,
+   "defense": 160,
+   "special-attack": 30,
+   "special-defense": 45,
+   "speed": 70
+  },
+  "locs": {
+   "rock-tunnel-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "rock-tunnel-b2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-victory-road-2-3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 8.8,
+  "weight_kg": 210.0
+ },
+ {
+  "id": 96,
+  "name": "drowzee",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "grassland",
+  "chain": "42",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 48,
+   "defense": 45,
+   "special-attack": 43,
+   "special-defense": 90,
+   "speed": 42
+  },
+  "locs": {
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 32.4
+ },
+ {
+  "id": 97,
+  "name": "hypno",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "grassland",
+  "chain": "42",
+  "from": "drowzee",
+  "legendary": false,
+  "stats": {
+   "hp": 85,
+   "attack": 73,
+   "defense": 70,
+   "special-attack": 73,
+   "special-defense": 115,
+   "speed": 67
+  },
+  "locs": {
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 75.6
+ },
+ {
+  "id": 98,
+  "name": "krabby",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "43",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 105,
+   "defense": 90,
+   "special-attack": 25,
+   "special-defense": 25,
+   "speed": 50
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 35
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 55
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 33
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "fuchsia-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 33
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 6.5
+ },
+ {
+  "id": 99,
+  "name": "kingler",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "43",
+  "from": "krabby",
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 130,
+   "defense": 115,
+   "special-attack": 50,
+   "special-defense": 50,
+   "speed": 75
+  },
+  "locs": {
+   "seafoam-islands-b1f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 60.0
+ },
+ {
+  "id": 100,
+  "name": "voltorb",
+  "types": [
+   "electric"
+  ],
+  "habitat": "urban",
+  "chain": "44",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 30,
+   "defense": 50,
+   "special-attack": 55,
+   "special-defense": 55,
+   "speed": 100
+  },
+  "locs": {
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 630
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 10.4
+ },
+ {
+  "id": 101,
+  "name": "electrode",
+  "types": [
+   "electric"
+  ],
+  "habitat": "urban",
+  "chain": "44",
+  "from": "voltorb",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 50,
+   "defense": 70,
+   "special-attack": 80,
+   "special-defense": 80,
+   "speed": 150
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 200
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 66.6
+ },
+ {
+  "id": 102,
+  "name": "exeggcute",
+  "types": [
+   "grass",
+   "psychic"
+  ],
+  "habitat": "forest",
+  "chain": "45",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 40,
+   "defense": 80,
+   "special-attack": 60,
+   "special-defense": 45,
+   "speed": 40
+  },
+  "locs": {
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 2.5
+ },
+ {
+  "id": 103,
+  "name": "exeggutor",
+  "types": [
+   "grass",
+   "psychic"
+  ],
+  "habitat": "forest",
+  "chain": "45",
+  "from": "exeggcute",
+  "legendary": false,
+  "stats": {
+   "hp": 95,
+   "attack": 95,
+   "defense": 85,
+   "special-attack": 125,
+   "special-defense": 75,
+   "speed": 55
+  },
+  "locs": {},
+  "height_m": 2.0,
+  "weight_kg": 120.0
+ },
+ {
+  "id": 104,
+  "name": "cubone",
+  "types": [
+   "ground"
+  ],
+  "habitat": "mountain",
+  "chain": "46",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 50,
+   "defense": 95,
+   "special-attack": 40,
+   "special-defense": 50,
+   "speed": 35
+  },
+  "locs": {
+   "pokemon-tower-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 9
+   },
+   "pokemon-tower-4f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 9
+   },
+   "pokemon-tower-5f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 9
+   },
+   "pokemon-tower-6f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 9
+   },
+   "pokemon-tower-7f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 6.5
+ },
+ {
+  "id": 105,
+  "name": "marowak",
+  "types": [
+   "ground"
+  ],
+  "habitat": "mountain",
+  "chain": "46",
+  "from": "cubone",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 80,
+   "defense": 110,
+   "special-attack": 50,
+   "special-defense": 80,
+   "speed": 45
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "kanto-victory-road-2-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 1
+   },
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 45.0
+ },
+ {
+  "id": 106,
+  "name": "hitmonlee",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "urban",
+  "chain": "47",
+  "from": "tyrogue",
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 120,
+   "defense": 53,
+   "special-attack": 35,
+   "special-defense": 110,
+   "speed": 87
+  },
+  "locs": {
+   "saffron-city-fighting-dojo": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.5,
+  "weight_kg": 49.8
+ },
+ {
+  "id": 107,
+  "name": "hitmonchan",
+  "types": [
+   "fighting"
+  ],
+  "habitat": "urban",
+  "chain": "47",
+  "from": "tyrogue",
+  "legendary": false,
+  "stats": {
+   "hp": 50,
+   "attack": 105,
+   "defense": 79,
+   "special-attack": 35,
+   "special-defense": 110,
+   "speed": 76
+  },
+  "locs": {
+   "saffron-city-fighting-dojo": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.4,
+  "weight_kg": 50.2
+ },
+ {
+  "id": 108,
+  "name": "lickitung",
+  "types": [
+   "normal"
+  ],
+  "habitat": "grassland",
+  "chain": "48",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 90,
+   "attack": 55,
+   "defense": 75,
+   "special-attack": 60,
+   "special-defense": 75,
+   "speed": 30
+  },
+  "locs": {
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 65.5
+ },
+ {
+  "id": 109,
+  "name": "koffing",
+  "types": [
+   "poison"
+  ],
+  "habitat": "urban",
+  "chain": "49",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 65,
+   "defense": 95,
+   "special-attack": 60,
+   "special-defense": 45,
+   "speed": 35
+  },
+  "locs": {
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 45
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 35
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 1.0
+ },
+ {
+  "id": 110,
+  "name": "weezing",
+  "types": [
+   "poison"
+  ],
+  "habitat": "urban",
+  "chain": "49",
+  "from": "koffing",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 90,
+   "defense": 120,
+   "special-attack": 85,
+   "special-defense": 70,
+   "speed": 60
+  },
+  "locs": {
+   "pokemon-mansion-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "pokemon-mansion-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "pokemon-mansion-3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 14
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 9.5
+ },
+ {
+  "id": 111,
+  "name": "rhyhorn",
+  "types": [
+   "ground",
+   "rock"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "50",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 85,
+   "defense": 95,
+   "special-attack": 30,
+   "special-defense": 30,
+   "speed": 25
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 115.0
+ },
+ {
+  "id": 112,
+  "name": "rhydon",
+  "types": [
+   "ground",
+   "rock"
+  ],
+  "habitat": "rough-terrain",
+  "chain": "50",
+  "from": "rhyhorn",
+  "legendary": false,
+  "stats": {
+   "hp": 105,
+   "attack": 130,
+   "defense": 120,
+   "special-attack": 45,
+   "special-defense": 45,
+   "speed": 40
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.9,
+  "weight_kg": 120.0
+ },
+ {
+  "id": 113,
+  "name": "chansey",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "51",
+  "from": "happiny",
+  "legendary": false,
+  "stats": {
+   "hp": 250,
+   "attack": 5,
+   "defense": 5,
+   "special-attack": 35,
+   "special-defense": 105,
+   "speed": 50
+  },
+  "locs": {
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   }
+  },
+  "height_m": 1.1,
+  "weight_kg": 34.6
+ },
+ {
+  "id": 114,
+  "name": "tangela",
+  "types": [
+   "grass"
+  ],
+  "habitat": "grassland",
+  "chain": "52",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 55,
+   "defense": 115,
+   "special-attack": 100,
+   "special-defense": 40,
+   "speed": 60
+  },
+  "locs": {
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.0,
+  "weight_kg": 35.0
+ },
+ {
+  "id": 115,
+  "name": "kangaskhan",
+  "types": [
+   "normal"
+  ],
+  "habitat": "grassland",
+  "chain": "53",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 105,
+   "attack": 95,
+   "defense": 80,
+   "special-attack": 40,
+   "special-defense": 80,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 1
+   }
+  },
+  "height_m": 2.2,
+  "weight_kg": 80.0
+ },
+ {
+  "id": 116,
+  "name": "horsea",
+  "types": [
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "54",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 40,
+   "defense": 70,
+   "special-attack": 70,
+   "special-defense": 25,
+   "speed": 60
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 30
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red"
+    ],
+    "rate": 15
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 40
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 60
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "vermilion-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 8.0
+ },
+ {
+  "id": 117,
+  "name": "seadra",
+  "types": [
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "54",
+  "from": "horsea",
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 65,
+   "defense": 95,
+   "special-attack": 95,
+   "special-defense": 45,
+   "speed": 85
+  },
+  "locs": {
+   "seafoam-islands-b1f": {
+    "v": [
+     "red"
+    ],
+    "rate": 1
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red"
+    ],
+    "rate": 4
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.2,
+  "weight_kg": 25.0
+ },
+ {
+  "id": 118,
+  "name": "goldeen",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "55",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 45,
+   "attack": 67,
+   "defense": 60,
+   "special-attack": 35,
+   "special-defense": 50,
+   "speed": 63
+  },
+  "locs": {
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "viridian-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 120
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "celadon-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 150
+   },
+   "fuchsia-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 150
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 75
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 140
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 84
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 90
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 50
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 50
+   }
+  },
+  "height_m": 0.6,
+  "weight_kg": 15.0
+ },
+ {
+  "id": 119,
+  "name": "seaking",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "55",
+  "from": "goldeen",
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 92,
+   "defense": 65,
+   "special-attack": 65,
+   "special-defense": 80,
+   "speed": 68
+  },
+  "locs": {
+   "cerulean-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "fuchsia-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 25
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 39.0
+ },
+ {
+  "id": 120,
+  "name": "staryu",
+  "types": [
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "56",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 45,
+   "defense": 55,
+   "special-attack": 70,
+   "special-defense": 55,
+   "speed": 85
+  },
+  "locs": {
+   "seafoam-islands-1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 19
+   },
+   "seafoam-islands-b1f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "seafoam-islands-b2f": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 10
+   },
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 70
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "pallet-town-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 60
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 30
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 20
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 34.5
+ },
+ {
+  "id": 121,
+  "name": "starmie",
+  "types": [
+   "water",
+   "psychic"
+  ],
+  "habitat": "sea",
+  "chain": "56",
+  "from": "staryu",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 75,
+   "defense": 85,
+   "special-attack": 100,
+   "special-defense": 85,
+   "speed": 115
+  },
+  "locs": {},
+  "height_m": 1.1,
+  "weight_kg": 80.0
+ },
+ {
+  "id": 122,
+  "name": "mr-mime",
+  "types": [
+   "psychic",
+   "fairy"
+  ],
+  "habitat": "urban",
+  "chain": "57",
+  "from": "mime-jr",
+  "legendary": false,
+  "stats": {
+   "hp": 40,
+   "attack": 45,
+   "defense": 65,
+   "special-attack": 100,
+   "special-defense": 120,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-route-2-north-towards-pewter-city": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 54.5
+ },
+ {
+  "id": 123,
+  "name": "scyther",
+  "types": [
+   "bug",
+   "flying"
+  ],
+  "habitat": "grassland",
+  "chain": "58",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 110,
+   "defense": 80,
+   "special-attack": 55,
+   "special-defense": 80,
+   "speed": 105
+  },
+  "locs": {
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "red",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.5,
+  "weight_kg": 56.0
+ },
+ {
+  "id": 124,
+  "name": "jynx",
+  "types": [
+   "ice",
+   "psychic"
+  ],
+  "habitat": "urban",
+  "chain": "59",
+  "from": "smoochum",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 50,
+   "defense": 35,
+   "special-attack": 115,
+   "special-defense": 95,
+   "speed": 95
+  },
+  "locs": {
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.4,
+  "weight_kg": 40.6
+ },
+ {
+  "id": 125,
+  "name": "electabuzz",
+  "types": [
+   "electric"
+  ],
+  "habitat": "grassland",
+  "chain": "60",
+  "from": "elekid",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 83,
+   "defense": 57,
+   "special-attack": 95,
+   "special-defense": 85,
+   "speed": 105
+  },
+  "locs": {
+   "kanto-power-plant-area": {
+    "v": [
+     "red"
+    ],
+    "rate": 5
+   }
+  },
+  "height_m": 1.1,
+  "weight_kg": 30.0
+ },
+ {
+  "id": 126,
+  "name": "magmar",
+  "types": [
+   "fire"
+  ],
+  "habitat": "mountain",
+  "chain": "61",
+  "from": "magby",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 95,
+   "defense": 57,
+   "special-attack": 100,
+   "special-defense": 85,
+   "speed": 93
+  },
+  "locs": {
+   "pokemon-mansion-3f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 10
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "blue"
+    ],
+    "rate": 4
+   }
+  },
+  "height_m": 1.3,
+  "weight_kg": 44.5
+ },
+ {
+  "id": 127,
+  "name": "pinsir",
+  "types": [
+   "bug"
+  ],
+  "habitat": "forest",
+  "chain": "62",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 125,
+   "defense": 100,
+   "special-attack": 55,
+   "special-defense": 70,
+   "speed": 85
+  },
+  "locs": {
+   "kanto-safari-zone-middle": {
+    "v": [
+     "blue"
+    ],
+    "rate": 4
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "blue"
+    ],
+    "rate": 1
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 1
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 4
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.5,
+  "weight_kg": 55.0
+ },
+ {
+  "id": 128,
+  "name": "tauros",
+  "types": [
+   "normal"
+  ],
+  "habitat": "grassland",
+  "chain": "63",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 75,
+   "attack": 100,
+   "defense": 95,
+   "special-attack": 40,
+   "special-defense": 70,
+   "speed": 110
+  },
+  "locs": {
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 1
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 1.4,
+  "weight_kg": 88.4
+ },
+ {
+  "id": 129,
+  "name": "magikarp",
+  "types": [
+   "water"
+  ],
+  "habitat": "waters-edge",
+  "chain": "64",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 20,
+   "attack": 10,
+   "defense": 55,
+   "special-attack": 15,
+   "special-defense": 20,
+   "speed": 80
+  },
+  "locs": {
+   "seafoam-islands-b3f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 125
+   },
+   "kanto-sea-route-19-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-sea-route-20-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "cinnabar-island-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "viridian-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "cerulean-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "vermilion-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "celadon-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "fuchsia-city-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 190
+   },
+   "pallet-town-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-6-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-10-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-11-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 125
+   },
+   "kanto-route-17-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 125
+   },
+   "kanto-route-18-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 125
+   },
+   "kanto-sea-route-21-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-22-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-24-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-25-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 170
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 190
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 190
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 190
+   },
+   "vermilion-city-ss-anne-dock": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   },
+   "kanto-route-4-pokemon-center": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-3-pokemon-center": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.9,
+  "weight_kg": 10.0
+ },
+ {
+  "id": 130,
+  "name": "gyarados",
+  "types": [
+   "water",
+   "flying"
+  ],
+  "habitat": "waters-edge",
+  "chain": "64",
+  "from": "magikarp",
+  "legendary": false,
+  "stats": {
+   "hp": 95,
+   "attack": 125,
+   "defense": 79,
+   "special-attack": 60,
+   "special-defense": 100,
+   "speed": 81
+  },
+  "locs": {
+   "fuchsia-city-area": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 6.5,
+  "weight_kg": 235.0
+ },
+ {
+  "id": 131,
+  "name": "lapras",
+  "types": [
+   "water",
+   "ice"
+  ],
+  "habitat": "sea",
+  "chain": "65",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 130,
+   "attack": 85,
+   "defense": 80,
+   "special-attack": 85,
+   "special-defense": 95,
+   "speed": 60
+  },
+  "locs": {
+   "saffron-city-silph-co-7f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 2.5,
+  "weight_kg": 220.0
+ },
+ {
+  "id": 132,
+  "name": "ditto",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "66",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 48,
+   "attack": 48,
+   "defense": 48,
+   "special-attack": 48,
+   "special-defense": 48,
+   "speed": 48
+  },
+  "locs": {
+   "kanto-route-13-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 5
+   },
+   "kanto-route-14-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 15
+   },
+   "kanto-route-15-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 20
+   },
+   "cerulean-cave-1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 5
+   },
+   "cerulean-cave-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 10
+   },
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 15
+   },
+   "kanto-route-23-area": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 35
+   },
+   "pokemon-mansion-b1f": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 4.0
+ },
+ {
+  "id": 133,
+  "name": "eevee",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "67",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 55,
+   "attack": 55,
+   "defense": 50,
+   "special-attack": 45,
+   "special-defense": 65,
+   "speed": 55
+  },
+  "locs": {
+   "celadon-city-celadon-mansion": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.3,
+  "weight_kg": 6.5
+ },
+ {
+  "id": 134,
+  "name": "vaporeon",
+  "types": [
+   "water"
+  ],
+  "habitat": "urban",
+  "chain": "67",
+  "from": "eevee",
+  "legendary": false,
+  "stats": {
+   "hp": 130,
+   "attack": 65,
+   "defense": 60,
+   "special-attack": 110,
+   "special-defense": 95,
+   "speed": 65
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 29.0
+ },
+ {
+  "id": 135,
+  "name": "jolteon",
+  "types": [
+   "electric"
+  ],
+  "habitat": "urban",
+  "chain": "67",
+  "from": "eevee",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 65,
+   "defense": 60,
+   "special-attack": 110,
+   "special-defense": 95,
+   "speed": 130
+  },
+  "locs": {},
+  "height_m": 0.8,
+  "weight_kg": 24.5
+ },
+ {
+  "id": 136,
+  "name": "flareon",
+  "types": [
+   "fire"
+  ],
+  "habitat": "urban",
+  "chain": "67",
+  "from": "eevee",
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 130,
+   "defense": 60,
+   "special-attack": 95,
+   "special-defense": 110,
+   "speed": 65
+  },
+  "locs": {},
+  "height_m": 0.9,
+  "weight_kg": 25.0
+ },
+ {
+  "id": 137,
+  "name": "porygon",
+  "types": [
+   "normal"
+  ],
+  "habitat": "urban",
+  "chain": "68",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 65,
+   "attack": 60,
+   "defense": 70,
+   "special-attack": 85,
+   "special-defense": 75,
+   "speed": 40
+  },
+  "locs": {
+   "celadon-city-prize-corner": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.8,
+  "weight_kg": 36.5
+ },
+ {
+  "id": 138,
+  "name": "omanyte",
+  "types": [
+   "rock",
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "69",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 35,
+   "attack": 40,
+   "defense": 100,
+   "special-attack": 90,
+   "special-defense": 55,
+   "speed": 35
+  },
+  "locs": {
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.4,
+  "weight_kg": 7.5
+ },
+ {
+  "id": 139,
+  "name": "omastar",
+  "types": [
+   "rock",
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "69",
+  "from": "omanyte",
+  "legendary": false,
+  "stats": {
+   "hp": 70,
+   "attack": 60,
+   "defense": 125,
+   "special-attack": 115,
+   "special-defense": 70,
+   "speed": 55
+  },
+  "locs": {},
+  "height_m": 1.0,
+  "weight_kg": 35.0
+ },
+ {
+  "id": 140,
+  "name": "kabuto",
+  "types": [
+   "rock",
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "70",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 30,
+   "attack": 80,
+   "defense": 90,
+   "special-attack": 55,
+   "special-defense": 45,
+   "speed": 55
+  },
+  "locs": {
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 0.5,
+  "weight_kg": 11.5
+ },
+ {
+  "id": 141,
+  "name": "kabutops",
+  "types": [
+   "rock",
+   "water"
+  ],
+  "habitat": "sea",
+  "chain": "70",
+  "from": "kabuto",
+  "legendary": false,
+  "stats": {
+   "hp": 60,
+   "attack": 115,
+   "defense": 105,
+   "special-attack": 65,
+   "special-defense": 70,
+   "speed": 80
+  },
+  "locs": {},
+  "height_m": 1.3,
+  "weight_kg": 40.5
+ },
+ {
+  "id": 142,
+  "name": "aerodactyl",
+  "types": [
+   "rock",
+   "flying"
+  ],
+  "habitat": "mountain",
+  "chain": "71",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 80,
+   "attack": 105,
+   "defense": 65,
+   "special-attack": 60,
+   "special-defense": 75,
+   "speed": 130
+  },
+  "locs": {
+   "cinnabar-island-cinnabar-lab": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.8,
+  "weight_kg": 59.0
+ },
+ {
+  "id": 143,
+  "name": "snorlax",
+  "types": [
+   "normal"
+  ],
+  "habitat": "mountain",
+  "chain": "72",
+  "from": "munchlax",
+  "legendary": false,
+  "stats": {
+   "hp": 160,
+   "attack": 110,
+   "defense": 65,
+   "special-attack": 65,
+   "special-defense": 110,
+   "speed": 30
+  },
+  "locs": {
+   "kanto-route-12-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   },
+   "kanto-route-16-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 2.1,
+  "weight_kg": 460.0
+ },
+ {
+  "id": 144,
+  "name": "articuno",
+  "types": [
+   "ice",
+   "flying"
+  ],
+  "habitat": "rare",
+  "chain": "73",
+  "from": null,
+  "legendary": true,
+  "stats": {
+   "hp": 90,
+   "attack": 85,
+   "defense": 100,
+   "special-attack": 95,
+   "special-defense": 125,
+   "speed": 85
+  },
+  "locs": {
+   "seafoam-islands-b4f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.7,
+  "weight_kg": 55.4
+ },
+ {
+  "id": 145,
+  "name": "zapdos",
+  "types": [
+   "electric",
+   "flying"
+  ],
+  "habitat": "rare",
+  "chain": "74",
+  "from": null,
+  "legendary": true,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 85,
+   "special-attack": 125,
+   "special-defense": 90,
+   "speed": 100
+  },
+  "locs": {
+   "kanto-power-plant-area": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.6,
+  "weight_kg": 52.6
+ },
+ {
+  "id": 146,
+  "name": "moltres",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "habitat": "rare",
+  "chain": "75",
+  "from": null,
+  "legendary": true,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 90,
+   "special-attack": 125,
+   "special-defense": 85,
+   "speed": 90
+  },
+  "locs": {
+   "kanto-victory-road-2-2f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 2.0,
+  "weight_kg": 60.0
+ },
+ {
+  "id": 147,
+  "name": "dratini",
+  "types": [
+   "dragon"
+  ],
+  "habitat": "waters-edge",
+  "chain": "76",
+  "from": null,
+  "legendary": false,
+  "stats": {
+   "hp": 41,
+   "attack": 64,
+   "defense": 45,
+   "special-attack": 50,
+   "special-defense": 50,
+   "speed": 50
+  },
+  "locs": {
+   "kanto-safari-zone-middle": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-1-east": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-2-north": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "kanto-safari-zone-area-3-west": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 25
+   },
+   "celadon-city-prize-corner": {
+    "v": [
+     "red",
+     "blue"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 1.8,
+  "weight_kg": 3.3
+ },
+ {
+  "id": 148,
+  "name": "dragonair",
+  "types": [
+   "dragon"
+  ],
+  "habitat": "waters-edge",
+  "chain": "76",
+  "from": "dratini",
+  "legendary": false,
+  "stats": {
+   "hp": 61,
+   "attack": 84,
+   "defense": 65,
+   "special-attack": 70,
+   "special-defense": 70,
+   "speed": 70
+  },
+  "locs": {
+   "kanto-safari-zone-middle": {
+    "v": [
+     "yellow"
+    ],
+    "rate": 10
+   }
+  },
+  "height_m": 4.0,
+  "weight_kg": 16.5
+ },
+ {
+  "id": 149,
+  "name": "dragonite",
+  "types": [
+   "dragon",
+   "flying"
+  ],
+  "habitat": "waters-edge",
+  "chain": "76",
+  "from": "dragonair",
+  "legendary": false,
+  "stats": {
+   "hp": 91,
+   "attack": 134,
+   "defense": 95,
+   "special-attack": 100,
+   "special-defense": 100,
+   "speed": 80
+  },
+  "locs": {},
+  "height_m": 2.2,
+  "weight_kg": 210.0
+ },
+ {
+  "id": 150,
+  "name": "mewtwo",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "rare",
+  "chain": "77",
+  "from": null,
+  "legendary": true,
+  "stats": {
+   "hp": 106,
+   "attack": 110,
+   "defense": 90,
+   "special-attack": 154,
+   "special-defense": 90,
+   "speed": 130
+  },
+  "locs": {
+   "cerulean-cave-b1f": {
+    "v": [
+     "red",
+     "blue",
+     "yellow"
+    ],
+    "rate": 100
+   }
+  },
+  "height_m": 2.0,
+  "weight_kg": 122.0
+ },
+ {
+  "id": 151,
+  "name": "mew",
+  "types": [
+   "psychic"
+  ],
+  "habitat": "rare",
+  "chain": "78",
+  "from": null,
+  "legendary": true,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 100,
+   "special-attack": 100,
+   "special-defense": 100,
+   "speed": 100
+  },
+  "locs": {},
+  "height_m": 0.4,
+  "weight_kg": 4.0
+ }
+]

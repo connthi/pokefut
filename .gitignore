@@ -1,0 +1,10 @@
+# dependencies & builds
+node_modules/
+dist/
+*.tsbuildinfo
+# OS / editor
+.DS_Store
+.vscode/
+# local env
+.env
+.env.*

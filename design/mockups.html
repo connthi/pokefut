@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PokeFUT Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e13; --panel:#121922; --panel2:#18212c; --line:#253140; --text:#e9eef4; --muted:#8a99ab;
+  --accent:#f5c542; --accent2:#3fd0ff; --good:#3ddc84; --warn:#f5a742; --bad:#ff5d5d;
+  /* FUT 17–20 style card silhouette: arched top, shoulders, soft pointed base */
+  --cardmask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 280' preserveAspectRatio='none'%3E%3Cpath d='M100,2 C128,2 156,8 180,20 L192,30 Q198,35 198,42 L198,246 Q198,254 190,258 L110,276 Q100,279 90,276 L10,258 Q2,254 2,246 L2,42 Q2,35 8,30 L20,20 C44,8 72,2 100,2 Z'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;letter-spacing:.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 80px}
+header.top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:16px}
+header.top h1{margin:0;font-size:40px;font-weight:800;text-transform:uppercase}
+header.top h1 b{color:var(--accent)}
+header.top p{margin:4px 0 0;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:12px}
+.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg span{padding:7px 10px;color:var(--muted);font:600 11px Inter;text-transform:uppercase;letter-spacing:.06em;align-self:center}
+.seg button{background:none;border:0;color:var(--muted);padding:8px 12px;font:700 13px "Barlow Condensed";text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.seg button.on{background:var(--text);color:#0a0e13}
+section{margin-top:44px}
+section > h2{font-size:28px;margin:0 0 4px;text-transform:uppercase}
+section > .why{color:var(--muted);max-width:860px;margin:0 0 18px}
+.why b{color:var(--text)}
+.row{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+.cap{font:600 11px Inter;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:center;margin-top:8px}
+
+/* ================= CARD ================= */
+.cardwrap{perspective:1000px;width:var(--w,200px);height:calc(var(--w,200px)*1.4);cursor:pointer;flex:none;transition:transform .2s}
+.cardin{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.cardwrap.flipped .cardin{transform:rotateY(180deg)}
+.face,.back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg)}
+.shape{position:absolute;inset:0;-webkit-mask:var(--cardmask) center/100% 100% no-repeat;mask:var(--cardmask) center/100% 100% no-repeat}
+.cardwrap{filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.card{--u:calc(var(--w,200px)/200);font-family:"Barlow Condensed";color:var(--ink)}
+.card .bg{background:var(--metal)}
+.card .gloss{background:linear-gradient(160deg,rgba(255,255,255,.4),rgba(255,255,255,0) 38%,rgba(0,0,0,.16))}
+.card .sheen{background:repeating-linear-gradient(115deg,transparent 0 calc(var(--u)*14),rgba(255,255,255,.13) calc(var(--u)*14) calc(var(--u)*16));mix-blend-mode:overlay;opacity:0}
+.card.rare .sheen{opacity:1}
+.card svg.rim{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.card svg.rim path{fill:none;stroke:var(--rim);stroke-width:1.6;vector-effect:non-scaling-stroke;opacity:.9}
+.card .ovr{position:absolute;left:calc(var(--u)*26);top:calc(var(--u)*30);font-size:calc(var(--u)*42);font-weight:800;line-height:.85}
+.card .pos{position:absolute;left:calc(var(--u)*27);top:calc(var(--u)*68);font-size:calc(var(--u)*18);font-weight:700;line-height:1}
+.card .ids{position:absolute;left:calc(var(--u)*25);top:calc(var(--u)*92);display:flex;flex-direction:column;gap:calc(var(--u)*5);align-items:center;width:calc(var(--u)*26)}
+.card .tdot{width:calc(var(--u)*21);height:calc(var(--u)*21);border-radius:50%;display:grid;place-items:center;font:700 calc(var(--u)*8.5)/1 Inter;color:#fff;border:calc(var(--u)*1.5) solid rgba(255,255,255,.75);box-shadow:0 1px 2px rgba(0,0,0,.35)}
+.card .crest{width:calc(var(--u)*22);height:calc(var(--u)*24);clip-path:polygon(50% 0,100% 18%,100% 62%,50% 100%,0 62%,0 18%);display:grid;place-items:center;font:800 calc(var(--u)*8.5)/1 Inter;color:#fff}
+.card .hab{font-size:calc(var(--u)*14);line-height:1}
+.card .sprite{position:absolute;right:calc(var(--u)*14);top:calc(var(--u)*22);width:calc(var(--u)*120);height:calc(var(--u)*118);display:grid;place-items:center;overflow:visible}
+.card .sprite img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 calc(var(--u)*4) calc(var(--u)*3) rgba(0,0,0,.35))}
+/* pixel sets: crisp scaling; modern pixel sprites have padding, so overscale them */
+.card .sprite img.px{image-rendering:pixelated}
+.card .sprite img.pad{width:136%;height:136%;max-width:none;transform:translateY(-6%)}
+.card .sprite img.rby{width:150%;height:150%;max-width:none;transform:translateY(-8%)}
+.card .name{position:absolute;left:0;right:0;top:calc(var(--u)*146);text-align:center;font-size:calc(var(--u)*22);font-weight:800;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.card .rule{position:absolute;left:16%;right:16%;top:calc(var(--u)*178);height:calc(var(--u)*1.2);background:var(--ink);opacity:.3}
+.card .badge{position:absolute;left:50%;transform:translate(-50%,-50%);top:calc(var(--u)*178.5);white-space:nowrap;font:800 calc(var(--u)*8.5)/1 Inter;padding:calc(var(--u)*3) calc(var(--u)*6);border-radius:calc(var(--u)*4);background:var(--ink);color:var(--badgeInk,#fff);letter-spacing:.06em;text-transform:uppercase}
+.card .stats{position:absolute;left:calc(var(--u)*34);right:calc(var(--u)*28);top:calc(var(--u)*188);display:grid;grid-template-columns:1fr 1fr;column-gap:calc(var(--u)*12)}
+.card .stats div{display:flex;gap:calc(var(--u)*5);align-items:baseline;font-size:calc(var(--u)*16);line-height:1.1}
+.card .stats b{font-weight:800;min-width:calc(var(--u)*19);text-align:right}
+.card .stats span{font-weight:600;opacity:.8}
+.card .foot{position:absolute;left:0;right:0;top:calc(var(--u)*248);text-align:center;font:600 calc(var(--u)*9.5)/1 Inter;letter-spacing:.04em;opacity:.75;text-transform:uppercase}
+/* tiers */
+.t-bronze{--metal:linear-gradient(150deg,#e0a877,#ae6f43 45%,#6d3f20);--ink:#2b1608;--rim:#f6cfa9}
+.t-silver{--metal:linear-gradient(150deg,#f7f9fb,#c2cbd4 45%,#808c99);--ink:#1b232c;--rim:#ffffff}
+.t-gold{--metal:linear-gradient(150deg,#fff3b8,#f0c94a 40%,#a87b12);--ink:#2c1f02;--rim:#fff6cf}
+.t-inform{--metal:radial-gradient(90% 60% at 70% 18%,rgba(212,175,55,.35),transparent 60%),linear-gradient(150deg,#3b3b3b,#151515 50%,#000);--ink:#f3cf6b;--rim:#d4af37;--badgeInk:#111}
+.t-inform .badge{background:#f3cf6b}
+.t-inform .stats span,.t-inform .foot{color:#e9e2cc}
+.t-icon{--metal:radial-gradient(70% 45% at 65% 22%,rgba(255,215,120,.6),transparent 70%),linear-gradient(150deg,#fffaf0,#efe1bd 45%,#c4a76a);--ink:#3b2b0c;--rim:#b8892a}
+.t-shiny{--metal:conic-gradient(from 210deg at 60% 35%,#ff9ad5,#9ad8ff,#b6ffb0,#fff59a,#ffb08a,#ff9ad5);--ink:#14102a;--rim:#fff}
+.t-shiny .bg{animation:holo 6s linear infinite}
+@keyframes holo{to{filter:hue-rotate(360deg)}}
+.t-shiny .sprite::after{content:"✦";position:absolute;right:6%;top:2%;font-size:calc(var(--u)*20);color:#fff;text-shadow:0 0 8px #fff;animation:tw 1.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2;transform:scale(.7)}}
+/* direction B: type-tinted */
+body.dirB .card .bg{background:linear-gradient(165deg,var(--tc) 0%,color-mix(in srgb,var(--tc) 50%,#000) 100%)}
+body.dirB .card{--ink:#fff}
+body.dirB .card svg.rim path{stroke:var(--tierRim);stroke-width:4}
+body.dirB .t-bronze{--tierRim:#c4844f}body.dirB .t-silver{--tierRim:#d6dde4}body.dirB .t-gold{--tierRim:#f0c94a}
+body.dirB .t-inform{--tierRim:#d4af37}body.dirB .t-icon{--tierRim:#f6e7c1}body.dirB .t-shiny{--tierRim:#fff;--ink:#14102a}
+body.dirB .t-shiny .bg{background:conic-gradient(from 210deg at 60% 35%,#ff9ad5,#9ad8ff,#b6ffb0,#fff59a,#ffb08a,#ff9ad5)}
+/* direction C: Game Boy */
+body.dirC .card .bg{background:#9bbc0f}
+body.dirC .card{--ink:#0f380f}
+body.dirC .card .gloss{background:repeating-linear-gradient(0deg,rgba(15,56,15,.06) 0 2px,transparent 2px 4px)}
+body.dirC .card svg.rim path{stroke:var(--gbRim);stroke-width:5}
+body.dirC .t-bronze{--gbRim:#8b5a2b}body.dirC .t-silver{--gbRim:#aab4be}body.dirC .t-gold{--gbRim:#e0b420}
+body.dirC .t-inform{--gbRim:#222}body.dirC .t-icon{--gbRim:#f3e3b5}body.dirC .t-shiny{--gbRim:#ff7ad1}
+body.dirC .card .ovr,body.dirC .card .name,body.dirC .card .stats{font-family:"Courier New",monospace}
+body.dirC .card .sprite img{filter:grayscale(1) sepia(1) hue-rotate(40deg) saturate(2.4) brightness(.8) contrast(1.3)}
+
+/* back of card */
+.card .backin{position:absolute;inset:calc(var(--u)*30) calc(var(--u)*20) calc(var(--u)*30);font-family:Inter;font-size:calc(var(--u)*10);line-height:1.3;display:flex;flex-direction:column;gap:calc(var(--u)*6)}
+.backin h4{margin:0;font:800 calc(var(--u)*17)/1 "Barlow Condensed";text-transform:uppercase;text-align:center}
+.backin .kv{display:grid;grid-template-columns:auto 1fr;gap:calc(var(--u)*2) calc(var(--u)*6)}
+.backin .kv i{font-style:normal;opacity:.7}
+.backin .bars div{display:grid;grid-template-columns:calc(var(--u)*30) 1fr calc(var(--u)*20);gap:calc(var(--u)*4);align-items:center}
+.backin .bars em{height:calc(var(--u)*5);border-radius:3px;background:rgba(0,0,0,.18);position:relative;overflow:hidden}
+.backin .bars em::after{content:"";position:absolute;inset:0;width:var(--p);background:var(--ink);opacity:.75}
+.backin .posgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:calc(var(--u)*2);text-align:center}
+.backin .posgrid div{border-radius:calc(var(--u)*3);padding:calc(var(--u)*2) 0;background:rgba(0,0,0,.08)}
+.backin .posgrid div.hi{background:var(--ink);color:#fff}
+.t-inform .backin .posgrid div.hi{color:#111}
+.backin .chips{display:flex;flex-wrap:wrap;gap:calc(var(--u)*3)}
+.backin .chips span{border:1px solid currentColor;border-radius:99px;padding:0 calc(var(--u)*5);opacity:.85}
+
+/* mini card (pitch / bench) */
+.mini .stats,.mini .rule,.mini .foot,.mini .ids,.mini .badge{display:none}
+.mini .sprite{width:calc(var(--u)*150);height:calc(var(--u)*130);top:calc(var(--u)*34);right:calc(var(--u)*25)}
+.mini .name{top:calc(var(--u)*176);font-size:calc(var(--u)*30)}
+.mini .ovr{font-size:calc(var(--u)*54);left:calc(var(--u)*24);top:calc(var(--u)*34)}
+.mini .pos{display:none}
+.card .name,.card .ovr{z-index:2;text-shadow:0 1px 0 rgba(255,255,255,.25)}
+.t-inform .name,.t-inform .ovr{text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.mini .sprite{height:calc(var(--u)*118);top:calc(var(--u)*40)}
+.mini .sprite img.pad{width:128%;height:128%}
+.mini .sprite img.rby{width:135%;height:135%}
+
+/* annotated anatomy */
+.anat{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.anat ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.anat li b{color:var(--accent)}
+@media (max-width:760px){.anat{grid-template-columns:1fr;justify-items:center}}
+
+/* ================= DRAFT / REVEAL ================= */
+.draft{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.draftbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:700 15px "Barlow Condensed";text-transform:uppercase}
+.pill small{font:600 10px Inter;color:var(--muted);letter-spacing:.08em}
+.btn{background:var(--accent);color:#1b1503;border:0;border-radius:10px;padding:11px 18px;font:800 16px "Barlow Condensed";text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.progress{display:flex;gap:3px;margin:10px 0 16px}
+.progress i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.progress i.done{background:var(--accent)}
+.progress i.now{background:var(--accent2)}
+.picks{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;min-height:300px;align-items:center}
+.cardback{background:radial-gradient(circle at 50% 40%,#22344a,#101a26);display:grid;place-items:center}
+.cardback .ball{width:42%;aspect-ratio:1;border-radius:50%;background:linear-gradient(#e33 0 47%,#111 47% 53%,#f4f4f4 53%);box-shadow:0 0 0 4px #111 inset;position:relative;transition:opacity .2s}
+.cardback .ball::after{content:"";position:absolute;inset:38%;border-radius:50%;background:#f4f4f4;box-shadow:0 0 0 4px #111}
+.cardback .sil{position:absolute;inset:14% 12% 32%;display:grid;place-items:center;opacity:0;transition:opacity .25s}
+.cardback .sil img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;filter:brightness(0) drop-shadow(0 0 6px rgba(63,208,255,.8))}
+.cardback .who{position:absolute;bottom:16%;left:0;right:0;text-align:center;font:800 17px "Barlow Condensed";color:var(--accent2);text-transform:uppercase;opacity:0;transition:opacity .25s}
+.cardwrap.sil .cardback .sil,.cardwrap.sil .cardback .who{opacity:1}
+.cardwrap.sil .cardback .ball{opacity:.08}
+.cardwrap.pickable:hover{transform:translateY(-6px)}
+.walkout{position:fixed;inset:0;background:radial-gradient(circle at 50% 45%,#1d2f4a,#05070b 70%);display:none;place-items:center;z-index:50;overflow:hidden}
+.walkout.on{display:grid}
+.walkout .wbox{text-align:center;position:relative;display:grid;place-items:center}
+.walkout .clue{font:800 64px "Barlow Condensed";text-transform:uppercase;letter-spacing:.04em;opacity:0;transform:scale(1.3);transition:all .35s}
+.walkout .clue.show{opacity:1;transform:none}
+.walkout .clue small{display:block;font:600 14px Inter;letter-spacing:.2em;color:var(--muted)}
+.walkout .rays{position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,rgba(245,197,66,.12) 0 6deg,transparent 6deg 18deg);animation:spin 14s linear infinite;opacity:0;transition:opacity .5s}
+.walkout.final .rays{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ================= SQUAD SCREEN (FUT 16–20 style) ================= */
+.stagebox{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#060a10}
+.stage{position:relative;width:1160px;height:860px;transform-origin:0 0;overflow:hidden;font-family:"Barlow Condensed";
+  background:radial-gradient(35% 26% at 6% 0%,rgba(255,255,225,.35),transparent 70%),radial-gradient(35% 26% at 94% 0%,rgba(255,255,225,.35),transparent 70%),
+  linear-gradient(#0c1420 0,#1a2942 110px,#0f1a2a 170px,#0b1a12 100%)}
+.stage .crowd{position:absolute;left:0;right:0;top:0;height:150px;opacity:.6;
+  background:radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 1.7px) 0 0/9px 7px,radial-gradient(circle,rgba(140,180,255,.3) 1px,transparent 1.7px) 4px 3px/11px 9px,radial-gradient(circle,rgba(255,90,90,.25) 1px,transparent 1.7px) 2px 5px/13px 11px;
+  -webkit-mask:linear-gradient(#000,#000 55%,transparent);mask:linear-gradient(#000,#000 55%,transparent)}
+.stage svg.field{position:absolute;inset:0;width:100%;height:100%}
+.stage .links line{stroke-linecap:round;transition:opacity .2s}
+.stage .links line.sh{stroke:#031006;stroke-width:10;opacity:.5}
+.stage .links line.l{stroke-width:5.5}
+.stage .links line.g{stroke:#41ff5e}.stage .links line.o{stroke:#ffae1a}.stage .links line.r{stroke:#ff3b30}
+.stage.hovering .links line{opacity:.12}.stage.hovering .links line.hot{opacity:1}
+.pslot{position:absolute;transform:translate(-50%,-55%);display:flex;flex-direction:column;align-items:center;transition:opacity .2s}
+.stage.hovering .pslot{opacity:.35}.stage.hovering .pslot.on{opacity:1}
+.pslot .cardwrap{cursor:pointer}
+.pslot:hover{z-index:5}.pslot:hover .cardwrap{transform:translateY(-4px)}
+.hex{margin-top:-9px;position:relative;z-index:3;min-width:50px;height:22px;padding:0 13px;display:grid;place-items:center;font:800 14px/1 "Barlow Condensed";letter-spacing:.06em;color:#fff;
+  clip-path:polygon(14% 0,86% 0,100% 50%,86% 100%,14% 100%,0 50%)}
+.hex.g{background:linear-gradient(#273246 62%,#1fa33a 62%)}.hex.o{background:linear-gradient(#273246 62%,#d98a00 62%)}.hex.r{background:linear-gradient(#273246 62%,#d22b22 62%)}
+.card .foot.chemfoot{opacity:1;font:800 calc(var(--u)*12.5)/1 "Barlow Condensed";letter-spacing:.06em;top:calc(var(--u)*245)}
+.chemfoot em{font-style:normal;padding:calc(var(--u)*1) calc(var(--u)*5);border-radius:calc(var(--u)*3);background:rgba(0,0,0,.78);color:var(--cc);margin-left:calc(var(--u)*2)}
+.chemfoot em.g{--cc:#41ff5e}.chemfoot em.o{--cc:#ffae1a}.chemfoot em.r{--cc:#ff5a4f}
+.panel{position:absolute;background:rgba(232,240,246,.94);color:#14202c;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.45);font-family:Inter}
+.panel h6{margin:0;font:800 12px "Barlow Condensed";letter-spacing:.14em;text-transform:uppercase;color:#5a6c80}
+.p-left{left:16px;top:16px;width:214px;padding:12px;display:flex;flex-direction:column;gap:7px}
+.p-left .big{font:800 21px/1 "Barlow Condensed";text-transform:uppercase}
+.p-left .mgr{display:flex;gap:10px;align-items:center}
+.p-left .mgr .av{width:42px;height:56px;border-radius:5px;background:linear-gradient(150deg,#fff3b8,#e0b43a 50%,#a87b12);display:grid;place-items:center;font:800 17px "Barlow Condensed";color:#2c1f02;box-shadow:inset 0 0 0 2px #fff6cf;flex:none}
+.p-left .mgr b{font:800 17px/1.05 "Barlow Condensed";text-transform:uppercase;display:block}
+.p-left .mgr small{font-size:11px;color:#5a6c80;line-height:1.25;display:block}
+.p-left .sel{border-top:1px solid #c9d5e0;padding-top:7px}
+.p-left .sel .nm{font:800 18px/1 "Barlow Condensed";text-transform:uppercase;display:flex;justify-content:space-between}
+.p-left .sel .grid{display:grid;grid-template-columns:1fr 1fr;gap:1px 12px;margin:5px 0;font:600 12px Inter}
+.p-left .sel .grid div{display:flex;justify-content:space-between;border-bottom:1px solid #d3dde6;padding:1px 0}
+.p-left .sel .lk{display:flex;justify-content:space-between;font-size:11.5px;line-height:1.5}
+.p-left .sel .lk b{font-weight:800}
+.p-right{right:16px;top:16px;width:250px;padding:12px 14px 14px}
+.p-right .r1{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.p-right .r1 span{font:600 13px Inter;color:#46586b}
+.p-right .r1 b{font:800 30px/1 "Barlow Condensed"}
+.p-right .stars{color:#e8a400;font-size:15px;letter-spacing:1px;margin-left:6px;vertical-align:4px}
+.p-right .bar{height:12px;border-radius:2px;background:#2a3542;margin-top:4px;overflow:hidden}
+.p-right .bar i{display:block;height:100%;background:linear-gradient(90deg,#38c8f0,#7fe8ff);transition:width .5s}
+.ftabs{position:absolute;left:16px;bottom:14px;display:flex;gap:4px}
+.ftabs button{background:rgba(232,240,246,.92);border:0;color:#14202c;font:800 15px "Barlow Condensed";padding:6px 12px;border-radius:3px;cursor:pointer;letter-spacing:.04em}
+.ftabs button.on{background:#38c8f0;color:#05202b}
+.stage .wm{position:absolute;right:16px;bottom:14px;font:700 14px "Barlow Condensed";color:rgba(255,255,255,.45);letter-spacing:.1em}
+.subs{display:flex;align-items:center;gap:8px;padding:10px 12px;background:linear-gradient(#1b2533,#121a25);border-top:1px solid #2b3a4d;overflow-x:auto}
+.subs .tag{writing-mode:vertical-rl;transform:rotate(180deg);font:800 13px "Barlow Condensed";letter-spacing:.2em;color:#fff;background:#2b3a4d;padding:8px 4px;border-radius:3px;flex:none}
+.subs .tag.res{background:#38c8f0;color:#05202b;margin-left:10px}
+.subs .cardwrap{cursor:default}
+.below{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px;color:var(--muted);font-size:12.5px}
+.below i{display:inline-block;width:22px;height:5px;border-radius:2px;vertical-align:middle;margin-right:6px}
+
+/* ================= SHARE ================= */
+.sharebox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden}
+.share{width:1200px;height:630px;transform-origin:0 0;position:relative;background:radial-gradient(120% 120% at 80% 0%,#173252,#0a0e13 60%);border-radius:12px;overflow:hidden;font-family:"Barlow Condensed"}
+.share .l{position:absolute;left:48px;top:44px;width:360px}
+.share .l h5{margin:0;font-size:22px;color:var(--accent);letter-spacing:.16em}
+.share .l h4{margin:6px 0 18px;font-size:64px;line-height:.9;text-transform:uppercase}
+.share .l .big{display:flex;gap:28px}
+.share .l .big div small{display:block;font:600 14px Inter;color:var(--muted);letter-spacing:.12em}
+.share .l .big div b{font-size:72px;line-height:1}
+.share .l p{font:500 18px Inter;color:var(--muted)}
+.share .shareR{position:absolute;right:22px;top:50px;width:638px;height:473px;border-radius:10px;overflow:hidden}
+.share .shareR .stage{transform:scale(.55)}
+.share .url{position:absolute;left:48px;bottom:34px;font:700 24px "Barlow Condensed";letter-spacing:.06em}
+
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.note h4{margin:0 0 6px;font:800 18px "Barlow Condensed";text-transform:uppercase}
+.note.good h4{color:var(--good)}.note.bad h4{color:var(--bad)}
+.note ul{margin:0;padding-left:18px;color:var(--muted)}
+.note li b{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Poke<b>FUT</b> · Card &amp; UI mockups</h1>
+      <p>v0.2 · FUT 17–20-era chemistry (0–100, link lines) · ratings from the prototype engine (not final) · click a card to flip it</p>
+    </div>
+    <div class="controls">
+      <div class="seg" id="dirSeg"><span>Card style</span><button data-v="A" class="on">A · Stadium</button><button data-v="B">B · Type</button><button data-v="C">C · Game Boy</button></div>
+      <div class="seg" id="spriteSeg"><span>Sprites</span><button data-v="pixel" class="on">Pixel</button><button data-v="artwork">Artwork</button><button data-v="home">3D</button><button data-v="animated">Animated</button><button data-v="rby">Red/Blue</button></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Squad screen · FUT 16–20 style</h2>
+    <p class="why">This is laid out like the classic squad screen:
+      <b>Overall Squad</b> rating ★ and chemistry bar top-right; squad, coach and selected-player panel top-left; formation tabs bottom-left; SUBS / RES strip underneath.
+      The stadium pitch has full cards on <b>thick link lines</b>: <b style="color:#41ff5e">green</b> / <b style="color:#ffae1a">orange</b> / <b style="color:#ff3b30">red</b>.
+      The <b>hex badge</b> under each card shows position fit, and <b>CHEM</b> on the card is player chem 0–10. <b>Hover a card</b> to isolate its links and read the breakdown.</p>
+    <div class="stagebox"><div id="stageScale"><div class="stage" id="stage"></div></div><div class="subs" id="subs"></div></div>
+    <div class="below"><span><i style="background:#41ff5e"></i>Strong · same club, or same type + habitat</span><span><i style="background:#ffae1a"></i>Weak · same type or habitat (Icons always ≥ weak)</span><span><i style="background:#ff3b30"></i>No link</span><span>Hex badge = position fit · CHEM = player chem</span></div>
+  </section>
+
+  <section>
+    <h2>The card · tiers</h2>
+    <p class="why">The new silhouette has an arched top, shoulders and a soft point at the base, after FUT 17–20 cards. <b>Rare</b> cards get shine lines. <b>In-Forms</b> = Gym / Elite Four aces as black-and-gold FIFA 16–20 "IF" cards. <b>Icons</b> = legendaries (cream and gold). <b>Shiny</b> = holographic. Defaults are <b>Stadium + Pixel</b>. Red/Blue sprites are now scaled up to fill the art area.</p>
+    <div class="row" id="tierRow"></div>
+  </section>
+
+  <section>
+    <h2>Card anatomy · front &amp; back</h2>
+    <div class="anat">
+      <div class="row" id="anatCards"></div>
+      <ol>
+        <li><b>OVR + position</b>: the rating at the card's best position.</li>
+        <li><b>Chemistry identity column</b>: type dot(s) = <i>nation</i>, habitat icon = <i>league</i>, crest = <i>club</i>. These three drive the link colors on the pitch.</li>
+        <li><b>Sprite</b> fills the art area.</li>
+        <li><b>Six face stats</b>. GK cards switch to DIV / HAN / KIC / REF / SPD / POS.</li>
+        <li><b>Footer</b>: skill moves ★, weak foot ★, work rate. <b>Badge</b>: PlayStyle, or IN-FORM / ICON / SHINY.</li>
+        <li><b>Back (click to flip)</b>: base-stat bars, size, rating at every position, traits.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>Draft pick · the reveal</h2>
+    <p class="why">FUT Draft's 1-of-5 with a "Who's that Pokémon?" silhouette on every card. Gold or better gets a FIFA 17–20-style <b>walkout</b>: type → habitat → club → silhouette → card.</p>
+    <div class="draft">
+      <div class="draftbar">
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="pill"><small>PICK</small> <span id="pickNo">1</span>/11</span>
+          <span class="pill"><small>SLOT</small> <span id="slotName">ST</span></span>
+          <span class="pill"><small>REROLLS</small> <span id="rerolls">2</span></span>
+        </div>
+        <div style="display:flex;gap:8px"><button class="btn ghost" id="rerollBtn">Reroll</button><button class="btn" id="rollBtn">Open pick</button></div>
+      </div>
+      <div class="progress" id="prog"></div>
+      <div class="picks" id="picks"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Share image · 1200×630</h2>
+    <p class="why">What Save Image / Copy Link produces, with the link lines included.</p>
+    <div class="sharebox"><div id="shareScale"><div class="share" id="share">
+      <div class="l">
+        <h5>MY KANTO XI</h5>
+        <h4>Safari Zone<br>Surge FC</h4>
+        <div class="big"><div><small>RATING</small><b id="shRating">–</b></div><div><small>CHEM</small><b id="shChem" style="color:var(--good)">–</b></div></div>
+        <p id="shForm">4-3-3 (2) · Coach Lt. Surge<br>Can you beat it?</p>
+      </div>
+      <div class="shareR"><div class="stage" id="shareStage"></div></div>
+      <div class="url">POKEFUT.APP</div>
+    </div></div></div>
+  </section>
+
+  <section>
+    <h2>Design rationale</h2>
+    <div class="notes">
+      <div class="note good"><h4>All-22 does</h4><ul>
+        <li><b>The field is always the hero</b>, with visible slots to fill.</li>
+        <li><b>Slot-machine reveals</b> with <b>scarce rerolls</b>.</li>
+        <li><b>A few big choices</b>, color-coded stats, no scrolling.</li>
+        <li><b>A dark broadcast look</b> with one accent color.</li>
+      </ul></div>
+      <div class="note bad"><h4>Poke-Baller falls flat</h4><ul>
+        <li><b>16+ options</b> in a scrolling list.</li>
+        <li><b>Tiny numbers per row</b>, overlapping text.</li>
+        <li><b>No card object</b>, and flat link lines.</li>
+        <li><b>Extra steps</b> before the payoff.</li>
+      </ul></div>
+      <div class="note"><h4>So PokeFUT will</h4><ul>
+        <li><b>Make the card the product.</b></li>
+        <li><b>Use a silhouette walkout</b> for every good pull.</li>
+        <li><b>Draw colored link lines</b> and show chem out of 100 (FUT 17–20 nostalgia).</li>
+        <li><b>Make everything end in a share image.</b></li>
+      </ul></div>
+    </div>
+  </section>
+</div>
+
+<div class="walkout" id="walkout"><div class="rays"></div><div class="wbox" id="wstage"></div></div>
+
+<script>
+const TYPE_COLOR={normal:"#A8A77A",fire:"#EE8130",water:"#6390F0",electric:"#F7D02C",grass:"#7AC74C",ice:"#96D9D6",fighting:"#C22E28",poison:"#A33EA1",ground:"#E2BF65",flying:"#A98FF3",psychic:"#F95587",bug:"#A6B91A",rock:"#B6A136",ghost:"#735797",dragon:"#6F35FC",steel:"#B7B7CE",fairy:"#D685AD"};
+const HAB={forest:"🌲",grassland:"🌾","waters-edge":"🏞️",sea:"🌊",mountain:"⛰️",cave:"🕳️",urban:"🏙️","rough-terrain":"🪨",rare:"✨"};
+const HABN={forest:"Forest",grassland:"Grassland","waters-edge":"Water's Edge",sea:"Sea",mountain:"Mountain",cave:"Cave",urban:"Urban","rough-terrain":"Rough Terrain",rare:"Rare"};
+const NICE={"nidoran-f":"Nidoran♀","nidoran-m":"Nidoran♂","mr-mime":"Mr. Mime",farfetchd:"Farfetch'd"};
+const nice=n=>NICE[n]||n[0].toUpperCase()+n.slice(1);
+const pad=i=>String(i).padStart(3,"0");
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+let spriteSet="pixel";
+function spriteInfo(c){
+  const shiny=c.version==="shiny";
+  const set={artwork:shiny?"artwork-shiny":"artwork",home:shiny?"home-shiny":"home",animated:shiny?"animated-shiny":"animated",pixel:shiny?"pixel-shiny":"pixel",rby:"rby"}[spriteSet];
+  const cls={pixel:"px pad",rby:"px rby",animated:"px"}[spriteSet]||"";
+  return {src:`../assets/sprites/${set}/${pad(c.id)}.${set.startsWith("animated")?"gif":"png"}`,cls};
+}
+function crestColor(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))%360;return `hsl(${h} 55% 38%)`}
+function abbr(s){return s.replace(/^Pok[ée]mon /,"P").replace(/[^A-Za-z0-9 ]/g,"").split(/\s+/).map(w=>w[0]).join("").slice(0,3).toUpperCase()}
+const OUTK=["PAC","SHO","PAS","DRI","DEF","PHY"],GKK=["DIV","HAN","KIC","REF","SPD","POS"];
+const RIM=`<svg class="rim" viewBox="0 0 200 280" preserveAspectRatio="none"><path transform="translate(100 140) scale(.93 .95) translate(-100 -140)" d="M100,2 C128,2 156,8 180,20 L192,30 Q198,35 198,42 L198,246 Q198,254 190,258 L110,276 Q100,279 90,276 L10,258 Q2,254 2,246 L2,42 Q2,35 8,30 L20,20 C44,8 72,2 100,2 Z"/></svg>`;
+function frontHTML(c,{mini=false,cls="face",chem=null}={}){
+  const keys=c.gk?GKK:OUTK,L=keys.slice(0,3),R=keys.slice(3);
+  const sp=spriteInfo(c);
+  const badge=c.version==="inform"?`IN-FORM · ${c.coach}`:c.tier==="icon"?"ICON":c.version==="shiny"?"SHINY":(c.plus?c.playstyles[0]+"+":c.playstyles[0]);
+  return `<div class="${cls} card ${mini?"mini":""} t-${c.tier} ${c.rare?"rare":""}" style="--tc:${TYPE_COLOR[c.types[0]]}">
+    <div class="shape bg"></div><div class="shape gloss"></div><div class="shape sheen"></div>${RIM}
+    <div class="ovr">${c.ovr}</div><div class="pos">${c.pos}</div>
+    <div class="ids">${c.types.map(t=>`<div class="tdot" style="background:${TYPE_COLOR[t]}" title="${t}">${t.slice(0,3).toUpperCase()}</div>`).join("")}
+      <div class="hab" title="${HABN[c.habitat]}">${HAB[c.habitat]}</div>
+      <div class="crest" style="background:${crestColor(c.club)}" title="${c.club}">${abbr(c.club)}</div></div>
+    <div class="sprite"><img class="${sp.cls}" src="${sp.src}" alt="${nice(c.name)}"></div>
+    <div class="name">${nice(c.name)}</div><div class="rule"></div>
+    <div class="stats">${[0,1,2].map(i=>`<div><b>${c.face[L[i]]}</b><span>${L[i]}</span></div><div><b>${c.face[R[i]]}</b><span>${R[i]}</span></div>`).join("")}</div>
+    <div class="badge">${badge}</div>
+    ${chem?`<div class="foot chemfoot">${c.wr} · CHEM<em class="${chem.t}">${chem.v}</em></div>`:`<div class="foot">${"★".repeat(c.sm)} SM · ${"★".repeat(c.wf)} WF · ${c.wr}</div>`}
+  </div>`;
+}
+function backHTML(c){
+  const b=c.base;
+  const bars=[["HP","hp"],["ATK","attack"],["DEF","defense"],["SP.A","special-attack"],["SP.D","special-defense"],["SPE","speed"]]
+    .map(([l,k])=>`<div><span>${l}</span><em style="--p:${Math.min(100,b[k]/200*100)}%"></em><span>${b[k]}</span></div>`).join("");
+  const order=["ST","LW","RW","CAM","LM","RM","CM","CDM","LWB","RWB","LB","RB","CB","GK"];
+  const posg=order.filter(p=>c.posOvr[p]!==undefined).slice(0,10).map(p=>`<div class="${p===c.pos?"hi":""}">${p}<br><b>${c.posOvr[p]}</b></div>`).join("");
+  const ft=Math.floor(c.height_m*39.37/12),inch=Math.round(c.height_m*39.37%12),lb=Math.round(c.weight_kg*2.2046);
+  return `<div class="back card t-${c.tier}" style="--tc:${TYPE_COLOR[c.types[0]]}"><div class="shape bg"></div><div class="shape gloss"></div>${RIM}
+    <div class="backin"><h4>#${pad(c.id)} ${nice(c.name)}</h4>
+      <div class="kv"><i>Club</i><span>${c.club}</span><i>Habitat</i><span>${HABN[c.habitat]}</span><i>Size</i><span>${ft}'${String(inch).padStart(2,"0")}" · ${lb} lb</span><i>Alt pos</i><span>${c.alt.join(", ")||"–"}</span></div>
+      <div class="bars">${bars}</div><div class="posgrid">${posg}</div>
+      <div class="chips">${[...new Set(c.playstyles)].map(p=>`<span>${p}${c.plus?"+":""}</span>`).join("")}</div>
+    </div></div>`;
+}
+function cardHTML(c,{w=200,mini=false}={}){
+  if(mini)return `<div class="cardwrap" style="--w:${w}px">${frontHTML(c,{mini:true,cls:"face"})}</div>`;
+  return `<div class="cardwrap" style="--w:${w}px"><div class="cardin">${frontHTML(c)}${backHTML(c)}</div></div>`;
+}
+let CARDS=[],BY={};
+const keyOf=c=>c.name+(c.version?":"+c.version:"");
+const get=(n,v)=>BY[n+(v?":"+v:"")];
+function mkShiny(name){if(BY[name+":shiny"])return BY[name+":shiny"];const c=JSON.parse(JSON.stringify(get(name)));c.version="shiny";c.tier="shiny";c.ovr=Math.min(99,c.ovr+1);for(const k in c.face)c.face[k]=Math.min(99,c.face[k]+1);c._key=keyOf(c);BY[c._key]=c;return c}
+const flipAll=root=>root.querySelectorAll(".cardwrap").forEach(w=>w.onclick=()=>w.classList.toggle("flipped"));
+
+/* ---------- position fit (FUT 17–20 style, side-agnostic flanks) ---------- */
+const base=p=>p.replace(/^[LR](?=(W|M|B|WB|CB|CM|CDM|ST)$)/,"").replace(/^[LR](CB|CM|CDM|ST)$/,"$1");
+const GROUP=p=>({LW:"W",RW:"W",LM:"M",RM:"M",LB:"FB",RB:"FB",LWB:"WB",RWB:"WB",LCB:"CB",RCB:"CB",CB:"CB",LCM:"CM",RCM:"CM",CM:"CM",LCDM:"CDM",RCDM:"CDM",CDM:"CDM",CAM:"CAM",LST:"ST",RST:"ST",ST:"ST",GK:"GK"})[p]||p;
+const RELATED=[["W","M"],["CM","CDM"],["CM","CAM"],["CAM","ST"],["W","ST"],["FB","WB"],["M","WB"]];
+function posFit(c,slot){
+  const s=GROUP(slot),mine=[c.pos,...c.alt].map(GROUP);
+  if(mine.includes(s))return "g";
+  if(mine.some(m=>RELATED.some(([a,b])=>(a===m&&b===s)||(b===m&&a===s))))return "o";
+  return "r";
+}
+/* ---------- link strength ---------- */
+function link(a,b){
+  const icon=x=>x.tier==="icon";
+  const type=a.types.some(t=>b.types.includes(t)),hab=a.habitat===b.habitat,club=a.club===b.club;
+  if(club||(type&&hab))return "g";
+  if(type||hab)return "o";
+  if(icon(a)||icon(b))return "o";
+  return "r";
+}
+/* ---------- formations: slot, x%, y% (pitch space), links ---------- */
+const FORM={
+  "433":{name:"4-3-3 (2)",slots:[["GK",50,90],["LB",12,70],["LCB",36,75],["RCB",64,75],["RB",88,70],["LCM",27,47],["CDM",50,56],["RCM",73,47],["LW",15,22],["ST",50,14],["RW",85,22]],
+    links:[[0,2],[0,3],[2,3],[1,2],[4,3],[1,5],[4,7],[2,6],[3,6],[5,6],[6,7],[5,8],[7,10],[6,9],[8,9],[10,9],[1,8],[4,10]],
+    xi:["kangaskhan","tauros","rhydon","dragonite","gyarados:shiny","exeggutor","poliwrath","machamp","zapdos","arcanine:inform","jolteon"]},
+  "442":{name:"4-4-2",slots:[["GK",50,90],["LB",12,70],["LCB",36,75],["RCB",64,75],["RB",88,70],["LM",12,40],["LCM",37,48],["RCM",63,48],["RM",88,40],["LST",36,15],["RST",64,15]],
+    links:[[0,2],[0,3],[2,3],[1,2],[4,3],[1,5],[4,8],[2,6],[3,7],[6,7],[5,6],[7,8],[5,9],[8,10],[6,9],[7,10],[9,10]],
+    xi:["kangaskhan","tauros","rhydon","dragonite","gyarados:shiny","zapdos","exeggutor","poliwrath","raichu:inform","arcanine:inform","flareon"]},
+  "4231":{name:"4-2-3-1",slots:[["GK",50,90],["LB",12,70],["LCB",36,75],["RCB",64,75],["RB",88,70],["LCDM",37,54],["RCDM",63,54],["LM",13,30],["CAM",50,32],["RM",87,30],["ST",50,11]],
+    links:[[0,2],[0,3],[2,3],[1,2],[4,3],[1,7],[4,9],[2,5],[3,6],[5,6],[5,8],[6,8],[7,5],[9,6],[7,10],[9,10],[8,10]],
+    xi:["kangaskhan","tauros","rhydon","dragonite","gyarados:shiny","poliwrath","machamp:inform","zapdos","alakazam:inform","jolteon","arcanine"]},
+};
+const SUBS=["snorlax","charizard","vaporeon","starmie:inform","pikachu:inform","electabuzz","gengar:inform"];
+const RES=["mewtwo","lapras","golem","nidoking","ninetales"];
+const COACH={name:"Lt. Surge",type:"electric"};
+let form="433";
+const card=k=>k.endsWith(":shiny")?mkShiny(k.split(":")[0]):BY[k];
+function computeChem(f){
+  const F=FORM[f],players=F.slots.map(([slot],i)=>({c:card(F.xi[i]),slot}));
+  const fit=players.map(p=>posFit(p.c,p.slot));
+  const L=F.links.map(([a,b])=>({a,b,s:link(players[a].c,players[b].c)}));
+  const val={g:2,o:1,r:0};
+  const chem=players.map((p,i)=>{
+    const mine=L.filter(l=>l.a===i||l.b===i);
+    const avg=mine.reduce((s,l)=>s+val[l.s],0)/Math.max(1,mine.length);
+    let c=Math.round(3*({g:1,o:.5,r:0}[fit[i]])+7*avg/2);
+    if(fit[i]==="o")c=Math.min(c,7); if(fit[i]==="r")c=Math.min(c,3);
+    const coach=p.c.types.includes(COACH.type)?1:0;
+    return {v:Math.min(10,c+coach),coach,links:mine};
+  });
+  return {players,fit,L,chem,total:Math.min(100,chem.reduce((s,x)=>s+x.v,0))};
+}
+function squadRating(rs){const s=rs.reduce((a,b)=>a+b,0),avg=s/rs.length;return Math.min(99,Math.round((s+rs.reduce((a,r)=>a+Math.max(0,r-avg),0))/rs.length))}
+const tone=v=>v>=7?"g":v>=4?"o":"r";
+/* perspective projection of pitch space (x 0..1 across, v 0..1 far→near) onto the 1160×860 stage */
+const SW=1160,SH=860,PJ={top:150,bot:900,topW:600,botW:1300,k:.45};
+function proj(x,v){const g=v/((1+PJ.k)-PJ.k*v);return [SW/2+(x-.5)*(PJ.topW+(PJ.botW-PJ.topW)*g),PJ.top+(PJ.bot-PJ.top)*g,g]}
+const pt=(x,v)=>proj(x,v).slice(0,2).map(n=>n.toFixed(1)).join(",");
+function fieldSVG(id,R,P){
+  let g="";const N=20,v0=-.12,dv=(1.0-v0)/N;
+  for(let i=0;i<N;i++){const a=v0+i*dv,b=a+dv;g+=`<polygon fill="${i%2?"#3f8f3b":"#48a044"}" points="${pt(-.2,a)} ${pt(1.2,a)} ${pt(1.2,b)} ${pt(-.2,b)}"/>`}
+  const W='stroke="rgba(255,255,255,.78)" stroke-width="2.4" fill="none"';
+  const rect=(x0,a,x1,b)=>`<polygon ${W} points="${pt(x0,a)} ${pt(x1,a)} ${pt(x1,b)} ${pt(x0,b)}"/>`;
+  let lines=rect(0,0,1,1)+`<line ${W} x1="${proj(0,.5)[0]}" y1="${proj(0,.5)[1]}" x2="${proj(1,.5)[0]}" y2="${proj(1,.5)[1]}"/>`+
+    rect(.2,0,.8,.157)+rect(.37,0,.63,.052)+rect(.2,.843,.8,1)+rect(.37,.948,.63,1);
+  lines+=`<polygon ${W} points="${Array.from({length:48},(_,k)=>{const t=k/48*2*Math.PI;return pt(.5+.135*Math.cos(t),.5+.087*Math.sin(t))}).join(" ")}"/>`;
+  const [gx1,gy]=proj(.45,0),[gx2]=proj(.55,0);
+  lines+=`<polygon points="${gx1},${gy} ${gx1},${gy-24} ${gx2},${gy-24} ${gx2},${gy}" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="2.6"/>`;
+  const links=R.L.map((l,k)=>`<line class="sh" data-k="${k}" x1="${P[l.a][0]}" y1="${P[l.a][1]}" x2="${P[l.b][0]}" y2="${P[l.b][1]}"/>`).join("")+
+              R.L.map((l,k)=>`<line class="l ${l.s}" data-k="${k}" x1="${P[l.a][0]}" y1="${P[l.a][1]}" x2="${P[l.b][0]}" y2="${P[l.b][1]}"/>`).join("");
+  return `<svg class="field" viewBox="0 0 ${SW} ${SH}"><defs><linearGradient id="fog-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04101a" stop-opacity=".6"/><stop offset=".5" stop-color="#04101a" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+    ${g}<rect x="0" y="0" width="${SW}" height="${SH}" fill="url(#fog-${id})"/>${lines}<g class="links">${links}</g></svg>`;
+}
+function selHTML(R,i){
+  const p=R.players[i],c=p.c,ch=R.chem[i],keys=c.gk?GKK:OUTK,word={g:"Strong",o:"Weak",r:"None"},col={g:"#1a9a33",o:"#c77d00",r:"#d22b22"};
+  return `<div class="nm"><span>${nice(c.name)}</span><span>${c.ovr} ${p.slot.replace(/^[LR](?=CB$|CM$|CDM$|ST$)/,"")}</span></div>
+    <div class="grid">${keys.map(k=>`<div><span>${k}</span><b>${c.face[k]}</b></div>`).join("")}</div>
+    ${ch.links.map(l=>{const o=R.players[l.a===i?l.b:l.a].c;return `<div class="lk"><span>↔ ${nice(o.name)}</span><b style="color:${col[l.s]}">${word[l.s]}</b></div>`}).join("")}
+    <div class="lk"><span>Position</span><b style="color:${col[R.fit[i]]}">${{g:"Natural",o:"Related",r:"Wrong"}[R.fit[i]]}</b></div>
+    <div class="lk"><span>Chemistry</span><b>${ch.v}/10${ch.coach?" (+1 coach)":""}</b></div>`;
+}
+function drawStage(el,{interactive=true,panels=true}={}){
+  const F=FORM[form],R=computeChem(form);
+  const P=F.slots.map(([,x,y])=>proj(x/100,.04+y/100*.86));
+  const rating=squadRating(R.players.map(p=>p.c.ovr)),stars=rating>=80?5:rating>=75?4:3;
+  let h=`<div class="crowd"></div>`+fieldSVG(el.id,R,P);
+  R.players.forEach(({c,slot},i)=>{
+    const [x,y,g]=P[i],w=Math.round(124*(.84+.16*g)),lbl=slot.replace(/^[LR](?=CB$|CM$|CDM$|ST$)/,"");
+    h+=`<div class="pslot" data-i="${i}" style="left:${x}px;top:${y}px;z-index:${Math.round(y)}"><div class="cardwrap" style="--w:${w}px">${frontHTML(c,{chem:{v:R.chem[i].v,t:tone(R.chem[i].v)}})}</div><div class="hex ${R.fit[i]}">${lbl}</div></div>`;
+  });
+  if(panels){
+    const best=R.players.reduce((b,p,i)=>p.c.ovr>R.players[b].c.ovr?i:b,0);
+    h+=`<div class="panel p-left"><h6>Squad</h6><div class="big">Safari Zone Surge FC</div>
+      <h6>Formation</h6><div class="big" style="font-size:19px">${F.name}</div>
+      <h6>Coach</h6><div class="mgr"><div class="av">LS</div><div><b>Lt. Surge</b><small>Vermilion Gym · Electric<br>+1 chem to Electric types</small></div></div>
+      <div class="sel">${selHTML(R,best)}</div></div>
+      <div class="panel p-right"><h6>Overall squad</h6>
+        <div class="r1"><span>Rating</span><b>${rating}<span class="stars">${"★".repeat(stars)}${"☆".repeat(5-stars)}</span></b></div>
+        <div class="r1"><span>Chemistry</span><b>${R.total}</b></div><div class="bar"><i style="width:${R.total}%"></i></div></div>
+      <div class="ftabs">${Object.entries(FORM).map(([k,f])=>`<button data-f="${k}" class="${k===form?"on":""}">${f.name}</button>`).join("")}</div>
+      <div class="wm">POKEFUT · MOCKUP</div>`;
+  }
+  el.innerHTML=h;
+  if(panels)el.querySelectorAll(".ftabs button").forEach(b=>b.onclick=()=>{form=b.dataset.f;renderSquad()});
+  if(interactive)el.querySelectorAll(".pslot").forEach(s=>{
+    s.onmouseenter=()=>{const i=+s.dataset.i;el.classList.add("hovering");s.classList.add("on");
+      R.L.forEach((l,k)=>{if(l.a===i||l.b===i){el.querySelectorAll(`line[data-k="${k}"]`).forEach(x=>x.classList.add("hot"));el.querySelector(`.pslot[data-i="${l.a===i?l.b:l.a}"]`).classList.add("on")}});
+      const sel=el.querySelector(".sel");if(sel)sel.innerHTML=selHTML(R,i)};
+    s.onmouseleave=()=>{el.classList.remove("hovering");el.querySelectorAll(".on,.hot").forEach(x=>x.classList.remove("on","hot"))};
+  });
+  return {R,rating};
+}
+function renderSquad(){
+  const {R,rating}=drawStage(document.getElementById("stage"));
+  document.getElementById("subs").innerHTML=`<span class="tag">SUBS</span>`+SUBS.map(k=>cardHTML(card(k),{mini:true,w:62})).join("")+
+    `<span class="tag res">RES</span>`+RES.map(k=>cardHTML(card(k),{mini:true,w:62})).join("");
+  document.getElementById("shRating").textContent=rating;document.getElementById("shChem").textContent=R.total;
+  document.getElementById("shForm").innerHTML=`${FORM[form].name} · Coach Lt. Surge<br>Can you beat it?`;
+  drawStage(document.getElementById("shareStage"),{interactive:false,panels:false});
+  fitStage();
+}
+function fitStage(){const box=document.getElementById("stageScale"),st=document.getElementById("stage");if(!box)return;const s=Math.min(1,box.parentElement.clientWidth/SW);st.style.transform=`scale(${s})`;box.style.height=SH*s+"px"}
+
+/* ---------- tiers ---------- */
+function renderTiers(){
+  const first=f=>CARDS.filter(c=>!c.version).filter(f).sort((a,b)=>b.ovr-a.ovr)[0];
+  const pickT=(t,r)=>first(c=>c.tier===t&&c.rare===r&&!c.gk);
+  const lbl=c=>c.version==="inform"?"In-Form (Gym ace)":c.version==="shiny"?"Shiny":c.tier==="icon"?"Icon":(c.gk?"GK · ":"")+cap(c.tier)+" · "+(c.rare?"rare":"common");
+  const list=[get("caterpie"),pickT("bronze",true),get("wartortle"),pickT("silver",true),pickT("gold",false),get("charizard"),get("snorlax"),
+    get("gengar","inform"),get("mewtwo"),mkShiny("gyarados")].filter(Boolean).map(c=>[lbl(c),c]);
+  document.getElementById("tierRow").innerHTML=list.map(([l,c])=>`<div>${cardHTML(c,{w:190})}<div class="cap">${l} · ${nice(c.name)}</div></div>`).join("");
+  document.getElementById("anatCards").innerHTML=cardHTML(get("pikachu","inform"),{w:240})+cardHTML(get("pikachu"),{w:240});
+  flipAll(document.getElementById("tierRow"));flipAll(document.getElementById("anatCards"));
+  document.querySelectorAll("#anatCards .cardwrap")[1]?.classList.add("flipped");
+}
+
+/* ---------- draft ---------- */
+const SLOTS=["ST","LW","RW","CM","CM","CDM","LB","CB","CB","RB","GK"];
+let pick=0,rerolls=2,busy=false;
+function renderProg(){document.getElementById("prog").innerHTML=SLOTS.map((s,i)=>`<i class="${i<pick?"done":i===pick?"now":""}"></i>`).join("");document.getElementById("pickNo").textContent=Math.min(pick+1,11);document.getElementById("slotName").textContent=SLOTS[Math.min(pick,10)];document.getElementById("rerolls").textContent=rerolls}
+function drawFive(slot){
+  let pool=CARDS.filter(c=>c.version!=="shiny"&&posFit(c,slot)==="g");if(pool.length<5)pool=CARDS.filter(c=>!c.version);
+  const out=[],used=new Set(),golds=pool.filter(c=>c.ovr>=75);
+  if(golds.length&&Math.random()<.85){const g=golds[Math.floor(Math.random()*golds.length)];out.push(g);used.add(g.name)}
+  while(out.length<5&&used.size<pool.length){const c=pool[Math.floor(Math.random()*pool.length)];if(!used.has(c.name)){used.add(c.name);out.push(c)}}
+  if(Math.random()<.12){const i=Math.floor(Math.random()*out.length);out[i]=mkShiny(out[i].name)}
+  return out.sort(()=>Math.random()-.5);
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function walkout(c){
+  const w=document.getElementById("walkout"),st=document.getElementById("wstage");w.classList.add("on");w.classList.remove("final");
+  const steps=[`<small>TYPE</small>${c.types.map(t=>`<span style="color:${TYPE_COLOR[t]}">${t.toUpperCase()}</span>`).join(" / ")}`,`<small>HABITAT</small>${HAB[c.habitat]} ${HABN[c.habitat]}`,`<small>CLUB</small><span style="color:${crestColor(c.club).replace("38%","62%")}">${c.club}</span>`];
+  for(const s of steps){st.innerHTML=`<div class="clue">${s}</div>`;await sleep(60);st.firstChild.classList.add("show");await sleep(1000)}
+  st.innerHTML=`<div class="clue"><small>WHO'S THAT POKÉMON?</small><img src="${spriteInfo(c).src}" style="height:${Math.min(220,Math.round(innerHeight*.45))}px;image-rendering:pixelated;filter:brightness(0) drop-shadow(0 0 14px #3fd0ff)"></div>`;await sleep(60);st.firstChild.classList.add("show");await sleep(1300);
+  w.classList.add("final");st.innerHTML=`<div class="clue">${cardHTML(c,{w:Math.min(280,Math.round(innerHeight*.72/1.4))})}</div>`;await sleep(60);st.firstChild.classList.add("show");await sleep(1700);w.classList.remove("on","final");
+}
+async function openPick(){
+  if(busy||pick>=11)return;busy=true;
+  const slot=SLOTS[pick],five=drawFive(slot),box=document.getElementById("picks");
+  box.innerHTML=five.map(c=>`<div class="cardwrap pickable" style="--w:180px" data-k="${c._key}"><div class="cardin">
+      <div class="face shape cardback"><div class="ball"></div><div class="sil"><img src="${spriteInfo(c).src}"></div><div class="who">Who's that Pokémon?</div></div>
+      ${frontHTML(c,{cls:"back"})}</div></div>`).join("");
+  const walk=five.filter(c=>c.ovr>=75||c.version).sort((a,b)=>b.ovr-a.ovr)[0];
+  for(const n of [...box.children]){const c=BY[n.dataset.k];
+    if(c===walk){await walkout(c);n.classList.add("flipped");continue}
+    n.classList.add("sil");await sleep(450);n.classList.remove("sil");n.classList.add("flipped");await sleep(220)}
+  [...box.children].forEach(n=>n.onclick=()=>{pick++;renderProg();box.innerHTML=`<div class="cap" style="font-size:14px">Locked ${nice(BY[n.dataset.k].name)} at ${slot}. ${pick<11?"Open the next pick →":"XI complete!"}</div>`});
+  busy=false;
+}
+document.getElementById("rollBtn").onclick=openPick;
+document.getElementById("rerollBtn").onclick=()=>{if(rerolls>0&&!busy&&document.querySelector("#picks .cardwrap")){rerolls--;renderProg();openPick()}};
+
+function fitShare(){const box=document.getElementById("shareScale"),sh=document.getElementById("share");const s=Math.min(1,(box.parentElement.clientWidth-32)/1200);sh.style.transform=`scale(${s})`;box.style.height=630*s+"px";box.style.width=1200*s+"px"}
+function renderAll(){renderSquad();renderTiers();renderProg();fitShare();fitStage()}
+addEventListener("resize",()=>{fitShare();fitStage()});
+document.querySelectorAll("#spriteSeg button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#spriteSeg button").forEach(x=>x.classList.toggle("on",x===b));spriteSet=b.dataset.v;renderAll()});
+document.querySelectorAll("#dirSeg button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#dirSeg button").forEach(x=>x.classList.toggle("on",x===b));document.body.classList.remove("dirB","dirC");if(b.dataset.v!=="A")document.body.classList.add("dir"+b.dataset.v)});
+fetch("cards.json").then(r=>r.json()).then(list=>{CARDS=list;list.forEach(c=>{c._key=keyOf(c);BY[c._key]=c});renderAll()});
+</script>
+</body>
+</html>
